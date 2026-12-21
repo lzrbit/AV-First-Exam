@@ -1,0 +1,11 @@
+frozen 2026-12-20 22:49:55 CST
+3263a69deb9f314f277132e490890453621c7be02732cda58f3f2bbc6e351740  params/frozen.json
+4762443119d4cdcd63d67970de4628ba4b4aba042a0dec5e529a527644749c89  rule.py
+a9bbb7917a1feef0d2f8db9a0c448863dff85680bfeb7ca84030038273f0f380  perceive.py
+6a2aafa20a92d16aaf1be7f6b5e9e3367aae6800b526d0d15fb8ee0453129c66  hugsim_rule.py
+e6eab8c0f4bc9b67eea9ceadeb52718877de72e6c7e498f5c52e50e5421feb7e  b2d_rule_agent.py
+fe37cb3446f8d236be781e3c9be4f8d2021fbc92a53e1966e236b2e2f8a6ba24  run_b2d_rule.py
+3821fcc39832b7848075fddb69f215e141dc67441a70ad2061e353c6e9bb5cc6  run_rule.py
+ecc3ea29bea1c03ec2d38435bd0cca7be9b58d51fb4f3f18e8dae5e64017b3b3  rule_lane.py
+2026-12-20 23:43:05 CST: run_b2d_rule.py changed, nothing else: it waits 600 s instead of 90 s for CARLA to load a map (Town13 took 148 s on the busy server).
+10c8457e13a4f13c9993c24931464af9a7a6c11b6ba179f8ee0e7d4954b0c871  run_b2d_rule.py

@@ -1,0 +1,9 @@
+benchmark,run,spearman_with_rest
+b2d,drivor_a,0.845746081218731
+b2d,drivor_b,0.9278781735491245
+b2d,drivor_c,0.8455695660846146
+b2d,drivor_d,0.8505326121439676
+b2d,drivor_e,0.8140620504880941
+hugsim,drivor_a,0.980006002842316
+hugsim,drivor_b,0.9767527015203227
+hugsim,drivor_d,0.974081477711412

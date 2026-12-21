@@ -47,7 +47,7 @@ More models are on the way.
 - [x] GPT-6.2 Sol in all three modes
 - [x] Claude Opus 5.5 in all three modes
 - [x] DeepSeek V4.1 Flash in Direct Control and Reward Scoring
-- [x] Test list and the scores of every run on GitHub
+- [x] Test list, prompts, scores, the control and the analysis code on GitHub
 
 **In progress**
 
@@ -57,7 +57,6 @@ More models are on the way.
 **Next**
 
 - [ ] More models in all three modes
-- [ ] Prompts and code on GitHub
 <!-- todo:end -->
 
 Which model should take the exam next? [Suggest one](https://github.com/lzrbit/AV-First-Exam/issues/new?template=new-model.yml).
@@ -68,6 +67,10 @@ Which model should take the exam next? [Suggest one](https://github.com/lzrbit/A
 |---|---|
 | [`results/tests.csv`](results/tests.csv) | The 200 tests: simulator, name, group and source |
 | [`results/scores/`](results/scores) | One file per run with the score of every test |
+| [`prompts/`](prompts) | What the agents were told in the three modes |
+| [`systems/`](systems) | What the agents wrote in System Orchestration: instructions for the online model and skill descriptions |
+| [`control/`](control) | The control: DrivoR with a simple car-following rule |
+| [`analysis/`](analysis) | The scripts behind the numbers of the paper, with their inputs and outputs |
 | [`data/`](data) | Names of the systems, to-do list and news |
 | [`scripts/build.py`](scripts/build.py) | Computes the leaderboard and writes it into this page and `website.json` |
 | [`website.json`](website.json) | What the website shows |

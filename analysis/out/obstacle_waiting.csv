@@ -1,0 +1,14 @@
+what,value
+obstacle routes,29.0
+critic_deepseek unfinished,23.0
+critic_deepseek standstill at the end >= 60 s,17.0
+"critic_deepseek median standstill at the end, s",77.0
+critic_deepseek mean share of decisions below 0.1 m/s,0.7933347121935297
+driver_sol obstacle routes ended by the simulated-time limit,21.0
+driver_opus obstacle routes ended by the simulated-time limit,22.0
+driver_deepseek obstacle routes ended by the simulated-time limit,2.0
+native_collab obstacle routes ended by time or standstill,22.0
+native_ours obstacle routes ended by time or standstill,23.0
+sol_medium obstacle routes ended by time or standstill,23.0
+opus_medium obstacle routes ended by time or standstill,21.0
+deepseek_high obstacle routes ended by time or standstill,23.0

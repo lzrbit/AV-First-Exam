@@ -1,0 +1,7 @@
+what,value
+closed-loop runs without Gemini,3500
+DrivoR runs,1000
+"driver decisions, three models, main setting",18205
+"driver decisions, all settings",31498
+plans reviewed by critic_deepseek,24312
+"dispatcher calls, four engineers",5089

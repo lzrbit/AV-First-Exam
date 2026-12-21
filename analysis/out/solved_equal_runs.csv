@@ -1,0 +1,7 @@
+benchmark,threshold,drivor_five_runs,critics_engineers_five_runs,ranked_systems,ranked_and_drivor,any_run,drivor_mean_run,driver_sol,driver_opus,driver_deepseek,critic_sol,critic_opus,critic_deepseek,engineer_sol,engineer_opus
+b2d,99.999,41,49,52,54,56,33.0,36,21,20,39,36,39,36,39
+hugsim,80.0,34,52,57,58,60,29.666666666666668,33,13,9,38,37,38,35,33
+hugsim,85.0,29,50,55,55,58,25.333333333333332,32,11,7,36,33,30,31,31
+hugsim,89.5,25,46,51,51,55,21.333333333333332,27,11,7,32,25,26,26,29
+hugsim,90.0,23,45,50,50,55,20.0,27,11,7,32,25,26,25,28
+hugsim,95.0,16,36,42,42,46,14.0,21,10,7,22,18,20,18,21

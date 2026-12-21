@@ -1,0 +1,10 @@
+scenario_family,routes,oncoming_lane,slow_cyclists,never_solved
+Accident,2,False,False,2
+AccidentTwoWays,4,True,False,4
+ConstructionObstacle,6,False,False,6
+ConstructionObstacleTwoWays,5,True,False,5
+HazardAtSideLaneTwoWays,4,True,True,0
+InvadingTurn,1,False,False,0
+ParkedObstacle,2,False,False,2
+ParkedObstacleTwoWays,4,True,False,4
+VehicleOpensDoorTwoWays,1,True,False,0

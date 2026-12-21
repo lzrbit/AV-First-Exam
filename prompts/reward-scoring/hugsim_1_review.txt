@@ -1,0 +1,24 @@
+Use the five attached views in the order described in image_metadata. The pink region
+depicts the original plan's swept vehicle footprint over its native prediction horizon.
+The 5 m grid and dashed horizon help relate image evidence to candidate coordinates.
+All candidate poses are [x forward, y left, heading counterclockwise], in metres and
+radians in the current ego frame. The poses are time-indexed by time_points_s.
+The origin is the current vehicle reference point, the initial pose is [0,0,0],
+and heading describes the direction of the vehicle's motion.
+
+For HUGSIM the HD-Score rewards route completion and penalizes collisions,
+leaving the drivable area, short time to collision and uncomfortable motion. No navigation
+command is provided; infer the intended route from the visible road and the original plan. Prioritize safety
+and legal progress while considering ride comfort. Compare the entire vehicle's
+footprint against road boundaries and other actors' likely positions at matching
+times. Use the historical image when available to estimate motion. Distinguish visual
+evidence from predictions about other actors. Describe material uncertainty and
+identify where and when a conflict is expected. Judge whether slowing, stopping or
+changing course is justified by the scene and weigh its effect on progress and comfort.
+Confirm that you inspected the supplied images and give a specific, nonempty reason.
+
+Assess the original candidate only. Accept if the evidence supports reasonable safe,
+lawful progress. Reject if the images and timed trajectory support a specific concern
+about safety, road rules, route alignment, comfort or avoidable lack of progress.
+Explain the evidence supporting the decision. Reply with accept, reason and
+inspected_images.

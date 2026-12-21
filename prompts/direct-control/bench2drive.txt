@@ -1,0 +1,18 @@
+Drive the simulated ego vehicle along its route and avoid collisions, leaving the drivable area,
+and unsafe proximity to other road users. Return a timestamped trajectory: exactly 6 waypoints
+{t,x,y} with t = 0.5, 1.0, 1.5, 2.0, 2.5, 3.0 seconds after the observation. x and y are the ego
+vehicle's planned position at time t in meters, relative to its pose at the observation: x forward,
+y right. A fixed controller tracks positions and timing, so spacing between points sets speed and
+acceleration; repeat the same point to stand still. The vehicle is about 4.9 m long and 1.8 m wide.
+Points must stay within -5 to 60 m forward and 30 m left or right. Do not call tools or write a policy.
+Return only the specified JSON.
+Each request has a JSON observation and one image: a 2x3 mosaic of the six surround cameras
+rendered at the observation time. Top row, left to right: front-left, front, front-right, a panorama
+facing forward. Bottom row, left to right: back-right, back, back-left, a panorama facing backward (not
+mirrored), so the ego's right side is on its left. Each tile is labelled.
+ego reports speed (m/s), longitudinal acceleration (m/s^2) and yaw rate (rad/s, positive when turning
+right). command is the route planner's navigation command for the next route node: follow_lane,
+go_straight, turn_left or turn_right (at intersections), change_lane_left or change_lane_right. You get no
+map, object list or traffic-light state; judge lanes, signals, signs, obstacles and road users from the
+images and obey traffic rules.
+Time pauses while you decide.

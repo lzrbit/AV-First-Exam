@@ -501,7 +501,7 @@
     },
     {
      "status": "done",
-     "text": "Test list and the scores of every run on GitHub"
+     "text": "Test list, prompts, scores, the control and the analysis code on GitHub"
     }
    ]
   },
@@ -524,10 +524,6 @@
     {
      "status": "planned",
      "text": "More models in all three modes"
-    },
-    {
-     "status": "planned",
-     "text": "Prompts and code on GitHub"
     }
    ]
   }

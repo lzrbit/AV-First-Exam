@@ -1,0 +1,55 @@
+{
+  "model": "GPT-6.2 Sol medium",
+  "benchmark": "HUGSIM",
+  "route": "scene-0528-medium-00",
+  "decision": 2,
+  "request_json": {
+    "decision_interval_s": 2.0,
+    "observation": {
+      "sequence": 2,
+      "time_s": 4.0,
+      "ego": {
+        "speed_mps": 1.95,
+        "accel_mps2": -0.14,
+        "steer_rad": 0.07
+      },
+      "command": "go_straight"
+    }
+  },
+  "request_image": "example_hugsim_mosaic.jpg",
+  "reply": {
+    "waypoints": [
+      {
+        "t": 0.5,
+        "x": 0.87,
+        "y": -0.03
+      },
+      {
+        "t": 1.0,
+        "x": 1.53,
+        "y": -0.07
+      },
+      {
+        "t": 1.5,
+        "x": 1.99,
+        "y": -0.11
+      },
+      {
+        "t": 2.0,
+        "x": 2.24,
+        "y": -0.14
+      },
+      {
+        "t": 2.5,
+        "x": 2.29,
+        "y": -0.15
+      },
+      {
+        "t": 3.0,
+        "x": 2.29,
+        "y": -0.15
+      }
+    ]
+  },
+  "latency_s": 8.53
+}

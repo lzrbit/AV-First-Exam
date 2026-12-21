@@ -5,7 +5,7 @@
       {"status": "done", "text": "GPT-6.2 Sol in all three modes"},
       {"status": "done", "text": "Claude Opus 5.5 in all three modes"},
       {"status": "done", "text": "DeepSeek V4.1 Flash in Direct Control and Reward Scoring"},
-      {"status": "done", "text": "Test list and the scores of every run on GitHub"}
+      {"status": "done", "text": "Test list, prompts, scores, the control and the analysis code on GitHub"}
     ]
   },
   {
@@ -18,8 +18,7 @@
   {
     "title": "Next",
     "items": [
-      {"status": "planned", "text": "More models in all three modes"},
-      {"status": "planned", "text": "Prompts and code on GitHub"}
+      {"status": "planned", "text": "More models in all three modes"}
     ]
   }
 ]

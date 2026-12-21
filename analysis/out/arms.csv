@@ -1,0 +1,20 @@
+arm,exam,role,model,effort,protocol,own_native,main,model_name
+drivor_a,baseline,specialist,DrivoR,,4 Hz,,1,DrivoR
+drivor_b,baseline,specialist,DrivoR,,4 Hz,,1,DrivoR
+drivor_c,baseline,specialist,DrivoR,,4 Hz,,1,DrivoR
+drivor_d,baseline,specialist,DrivoR,,4 Hz,,1,DrivoR
+drivor_e,baseline,specialist,DrivoR,,20 Hz,,1,DrivoR
+driver_sol,driver,driver,Sol,medium,,,1,GPT-6.2 Sol
+driver_opus,driver,driver,Opus,medium,,,1,Claude Opus 5.5
+driver_deepseek,driver,driver,DeepSeek,high,,,1,DeepSeek V4.1 Flash
+driver_sol_high,driver,driver,Sol,high,,,0,GPT-6.2 Sol
+driver_opus_high,driver,driver,Opus,high,,,0,Claude Opus 5.5
+critic_sol,critic,critic,Sol,medium,,drivor_a,1,GPT-6.2 Sol
+critic_opus,critic,critic,Opus,medium,,drivor_a,1,Claude Opus 5.5
+critic_deepseek,critic,critic,DeepSeek,high,,drivor_b,1,DeepSeek V4.1 Flash
+critic_sol_low,critic,critic,Sol,low,,drivor_a,0,GPT-6.2 Sol
+critic_gemini,critic,critic,Gemini,medium,,drivor_b,0,Gemini 4 Carbon
+engineer_sol,engineer,engineer,Sol,medium,full-trajectory,drivor_e,1,GPT-6.2 Sol
+engineer_opus,engineer,engineer,Opus,medium,full-trajectory,drivor_e,1,Claude Opus 5.5
+engineer_sol_high,engineer,engineer,Sol,high,speed-only,drivor_d,1,GPT-6.2 Sol
+engineer_opus_high,engineer,engineer,Opus,high,speed-only,drivor_c,1,Claude Opus 5.5

@@ -1,0 +1,6 @@
+model,termination,routes
+DeepSeek,Failed - Agent crashed,21
+DeepSeek,Failed - decision timeout,27
+Opus,Failed - Agent crashed,1
+Sol,Failed - Agent crashed,3
+Sol,Failed - decision timeout,1

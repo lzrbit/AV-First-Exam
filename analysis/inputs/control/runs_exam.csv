@@ -1,0 +1,401 @@
+benchmark,arm,version,params_file,params_sha256,route,attempt,attempts,steps,steps_with_vehicle_ahead,steps_limited,first_limited_s,score,progress,quality,status,sim_s,infractions,no_collision,drivable_area,time_to_collision,comfort,score_realized
+b2d,image,image,frozen.json,3263a69deb9f,10255,attempt-ormkl5n_,1,322,281,264,0.25,51.79,51.79,100.0,Failed - Agent got blocked,80.5,vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,10793,attempt-cl3yr2pp,1,299,27,23,0.25,32.802,46.86,70.0,Failed - Agent got blocked,74.65,red_light 1; vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,11010,attempt-idqeq9d9,1,138,113,67,0.25,100.0,100,100.0,Completed,34.3,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,11333,attempt-tkf4bc50,2,348,90,57,0.25,46.41,46.41,100.0,Failed - Agent got blocked,86.8,vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,12,attempt-0_rq9yq8,1,77,62,52,0.25,100.0,100,100.0,Completed,19.15,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,12791,attempt-dnt8s7dz,1,553,516,484,0.25,39.844,56.92,70.0,Failed - Agent got blocked,138.05,red_light 1; vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,12933,attempt-u0ju7cor,1,273,56,10,0.25,22.65,22.65,100.0,Failed - TickRuntime,68.25,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,13674,attempt-tbxmq0fq,1,282,82,12,0.25,23.8,23.8,100.0,Failed - Agent got blocked,70.3,vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,14382,attempt-x8rwwfdb,1,75,68,40,0.25,80.0,100,80.0,Completed,18.55,stop_infraction 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,14955,attempt-jr28lvxo,1,62,33,25,1.25,100.0,100,100.0,Completed,15.45,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,15102,attempt-8jj4xio7,1,50,24,14,7.75,100.0,100,100.0,Completed,12.4,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,15612,attempt-c5y1st5d,1,264,34,0,,13.77,13.77,100.0,Failed - Agent got blocked,65.8,vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,16486,attempt-5nuv0i6y,1,275,29,2,8.75,15.295,21.85,70.0,Failed - Agent got blocked,68.55,red_light 1; vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,16522,attempt-2touoezx,1,65,33,20,9.5,70.0,100,70.0,Completed,16.1,red_light 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,17280,attempt-3cpxjl0r,2,99,65,34,1.0,60.0,100,60.0,Completed,24.7,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,17749,attempt-q5ptlm9e,2,99,98,77,0.25,100.0,100,100.0,Completed,24.65,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,17965,attempt-twkzww85,1,98,97,60,0.25,50.0,100,50.0,Completed,24.45,collisions_pedestrian 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18160,attempt-c6oyg_0k,1,101,100,69,0.25,100.0,100,100.0,Completed,25.1,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18174,attempt-7jw_fz4o,1,198,197,131,0.25,100.0,100,100.0,Completed,49.3,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18344,attempt-qcdt6f2q,1,120,119,74,0.25,100.0,100,100.0,Completed,30.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18512,attempt-smahe6sn,1,305,56,25,0.25,28.63,28.63,100.0,Failed - TickRuntime,76.05,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18543,attempt-umb28iqh,1,380,332,64,0.25,23.01,35.4,65.0,Failed - TickRuntime,94.85,collisions_layout 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18551,attempt-fxyslbis,1,800,445,29,0.25,31.85,31.85,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18857,attempt-bq4ro4kw,1,465,79,34,0.25,31.94,31.94,100.0,Failed - TickRuntime,116.05,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,18868,attempt-bk1fm2_m,1,293,177,28,0.25,27.6,27.6,100.0,Failed - TickRuntime,73.05,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,19186,attempt-ckqp4eym,1,764,764,499,0.0,33.14,33.14,100.0,Failed - TickRuntime,191.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,19324,attempt-t_fieqtb,1,800,800,58,0.0,30.33,30.33,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,19486,attempt-tw51a4u0,2,800,800,50,0.0,31.61,31.61,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,19753,attempt-a71u3brq,1,653,645,438,0.25,23.652,39.42,60.0,Failed - TickRuntime,163.2,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,21009,attempt-11y6nij7,1,150,95,31,0.0,100.0,100,100.0,Completed,37.3,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,21037,attempt-rkokuffz,1,105,92,36,0.25,100.0,100,100.0,Completed,26.25,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,21102,attempt-cds1_ygw,1,157,124,46,0.25,100.0,100,100.0,Completed,39.1,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,21411,attempt-v0w_q0ue,3,251,214,49,0.25,100.0,100,100.0,Completed,62.65,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,21503,attempt-krmkuhqy,1,800,800,54,0.0,34.64,34.64,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,22331,attempt-op1mv3g8,1,92,74,38,0.25,100.0,100,100.0,Completed,23.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,22531,attempt-32tzuwcx,1,105,82,40,0.25,100.0,100,100.0,Completed,26.25,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,22590,attempt-zbvhlqxx,1,153,152,93,0.75,100.0,100,100.0,Completed,38.05,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,22606,attempt-e2slhkdc,1,154,149,80,0.0,100.0,100,100.0,Completed,38.4,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,22651,attempt-8781cbht,1,205,204,163,0.25,100.0,100,100.0,Completed,51.15,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,22983,attempt-m4t7v306,1,131,130,94,0.25,100.0,100,100.0,Completed,32.65,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,2299,attempt-fzj3zjnt,1,112,80,76,0.25,100.0,100,100.0,Completed,27.95,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,23299,attempt-i11u7jt9,1,81,80,42,0.25,100.0,100,100.0,Completed,20.2,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,23469,attempt-in5n44q5,1,129,112,95,0.25,100.0,100,100.0,Completed,32.25,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,23604,attempt-_rmv94g7,1,86,85,54,0.25,100.0,100,100.0,Completed,21.35,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24,attempt-94ywc0vi,2,76,57,45,0.25,100.0,100,100.0,Completed,19.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24099,attempt-7n61et63,1,104,56,32,0.25,60.0,100,60.0,Completed,25.85,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24207,attempt-ueo39zka,1,92,91,68,0.25,21.6,100,21.6,Completed,22.95,collisions_vehicle 3,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24519,attempt-l5xk4bqk,1,146,114,64,0.25,100.0,100,100.0,Completed,36.45,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24679,attempt-j1di58fw,1,132,117,79,0.25,100.0,100,100.0,Completed,32.8,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24721,attempt-dwhswi6m,1,120,119,114,0.25,100.0,100,100.0,Completed,30.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24948,attempt-7vcmhih8,2,340,285,29,0.25,52.42,52.42,100.0,Failed - TickRuntime,84.85,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,24955,attempt-kugsklws,1,800,705,212,0.25,32.34,32.34,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,25134,attempt-wk2zcq25,1,312,303,130,0.25,100.0,100,100.0,Completed,78.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,25612,attempt-dgjr9hjz,1,82,48,36,0.25,70.0,100,70.0,Completed,20.3,yield_emergency_vehicle_infractions 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,25774,attempt-wj1oza7j,1,359,353,348,0.0,29.124,48.54,60.0,Failed - TickRuntime,89.55,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26023,attempt-h2ey6wn8,1,86,52,29,0.25,60.0,100,60.0,Completed,21.35,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,2608,attempt-6v381pw6,1,800,695,68,0.25,23.6535,36.39,65.0,Failed - TickRuntime,200.0,collisions_layout 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26153,attempt-ywyjwplv,1,636,583,469,0.25,26.91,44.85,60.0,Failed - TickRuntime,158.85,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26365,attempt-nfaoq7w_,1,374,370,72,0.0,53.562,89.27,60.0,Failed - Agent got blocked,93.3,collisions_vehicle 1; vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26370,attempt-0yxxzd8r,1,100,97,54,0.25,100.0,100,100.0,Completed,24.9,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,2667,attempt-j0qizt02,2,328,325,288,0.25,26.958,44.93,60.0,Failed - TickRuntime,82.0,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26723,attempt-vzjchktj,1,211,103,62,0.75,59.381771,100,59.3818,Completed,52.55,collisions_layout 1; outside_route_lanes 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26828,attempt-h87npi5h,1,131,88,55,0.25,60.0,100,60.0,Completed,32.75,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,26872,attempt-v733rzr4,1,800,766,753,0.25,28.224,47.04,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,27297,attempt-ytf76mcr,1,279,81,23,0.25,36.87,36.87,100.0,Failed - Agent got blocked,69.75,vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,27392,attempt-sjgelok5,1,800,768,589,0.25,43.61,62.3,70.0,Failed - TickRuntime,200.0,red_light 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,27787,attempt-2rfwglog,1,341,275,15,18.25,29.376503,47.77,61.4957,Failed - Agent got blocked,85.05,red_light 1; outside_route_lanes 1; vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,27916,attempt-l_7qt51k,1,107,67,46,1.25,70.0,100,70.0,Completed,26.75,red_light 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,28,attempt-jj6j3uny,1,78,55,43,0.25,100.0,100,100.0,Completed,19.45,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,28147,attempt-4smqd2_g,1,122,70,54,0.25,60.0,100,60.0,Completed,30.35,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,29629,attempt-t2_3h1vf,4,800,326,62,0.25,36.14,36.14,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,29770,attempt-3fq585g5,1,343,81,33,0.25,30.37,30.37,100.0,Failed - TickRuntime,85.75,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,30202,attempt-28vky179,1,387,311,27,0.25,31.85,31.85,100.0,Failed - TickRuntime,96.55,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,30283,attempt-k8vss1lx,1,381,360,59,0.25,22.672,34.88,65.0,Failed - TickRuntime,95.05,collisions_layout 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,30596,attempt-bdgrhp63,5,800,800,82,0.0,35.39,35.39,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,30691,attempt-n1lw9v3s,1,800,795,88,0.0,34.88,34.88,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,30939,attempt-lpg3ayza,1,800,800,545,0.0,36.39,36.39,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,31100,attempt-lyruq5mm,1,316,316,67,0.0,33.14,33.14,100.0,Failed - TickRuntime,79.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,32517,attempt-t8bqgqcl,1,97,96,61,0.25,100.0,100,100.0,Completed,24.05,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,334,attempt-kacmcmq0,1,112,69,51,0.25,60.0,100,60.0,Completed,27.95,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,34436,attempt-dokryvmc,4,800,16,10,0.25,17.79,17.79,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,34867,attempt-6057xyxf,1,150,83,65,0.25,60.0,100,60.0,Completed,37.5,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,35243,attempt-h_2he1iq,1,545,414,339,0.25,36.006,60.01,60.0,Failed - TickRuntime,136.15,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,35330,attempt-o0or0i75,1,538,260,213,0.25,100.0,100,100.0,Completed,134.3,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,35418,attempt-9pe7e0zk,1,91,45,36,0.25,100.0,100,100.0,Completed,22.6,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,36792,attempt-7exo1pbf,1,131,32,30,0.25,100.0,100,100.0,Completed,32.65,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,37391,attempt-w6858ozz,1,91,57,31,0.25,58.807071,100,58.8071,Completed,22.75,collisions_vehicle 1; outside_route_lanes 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,3816,attempt-945xic8s,1,98,40,37,0.25,100.0,100,100.0,Completed,24.5,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,4,attempt-1xy4x8ym,1,77,59,48,0.25,100.0,100,100.0,Completed,19.25,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,4027,attempt-otfn69xe,1,261,11,9,0.25,18.76,18.76,100.0,Failed - TickRuntime,65.25,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,4104,attempt-qdncr5_j,1,800,793,21,0.25,39.95,39.95,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,4582,attempt-pqs5ku6s,1,265,94,7,0.25,15.58,15.58,100.0,Failed - TickRuntime,66.05,,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,469,attempt-p4z6r4ip,2,61,22,17,0.25,70.0,100,70.0,Completed,15.2,yield_emergency_vehicle_infractions 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,4721,attempt-q6i4v2zo,1,800,766,752,0.25,17.8836,42.58,42.0,Failed - TickRuntime,200.0,collisions_vehicle 1; red_light 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,6673,attempt-8gdxuw73,1,261,260,17,0.25,18.51,18.51,100.0,Failed - Agent got blocked,65.25,vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,6951,attempt-b7bng2cf,1,800,46,29,0.25,26.31,43.85,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,6999,attempt-ay1f7qdc,1,384,356,162,0.25,43.62,72.7,60.0,Failed - Agent got blocked,95.8,collisions_vehicle 1; vehicle_blocked 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,7165,attempt-kaw1_jsv,1,800,786,57,0.25,23.646,39.41,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,7616,attempt-gt6z3mjb,1,800,777,726,0.25,26.346,43.91,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,image,image,frozen.json,3263a69deb9f,9102,attempt-0rroyv34,1,332,46,19,0.25,42.11,42.11,100.0,Failed - Agent got blocked,82.8,vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,10255,attempt-8seajj6t,1,800,91,33,0.25,30.625,43.75,70.0,Failed - TickRuntime,200.0,red_light 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,10793,attempt-y5mwe81d,1,315,272,261,0.25,31.822,45.46,70.0,Failed - Agent got blocked,78.75,red_light 1; vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,11010,attempt-lwkihxvu,1,703,280,28,0.25,16.4,16.4,100.0,Failed - Agent got blocked,175.55,vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,11333,attempt-11yw8udc,1,248,114,71,0.25,100.0,100,100.0,Completed,61.9,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,12,attempt-s_ozw67a,1,77,49,42,0.25,100.0,100,100.0,Completed,19.2,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,12791,attempt-1en0_g0v,1,350,57,49,0.25,42.203,60.29,70.0,Failed - Agent got blocked,87.3,red_light 1; vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,12933,attempt-y39x_em1,1,177,58,31,0.25,70.0,100,70.0,Completed,44.15,red_light 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,13674,attempt-tk967b29,1,283,39,5,0.25,23.8,23.8,100.0,Failed - Agent got blocked,70.55,vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,14382,attempt-ah94fcii,2,72,63,34,0.25,80.0,100,80.0,Completed,18.0,stop_infraction 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,14955,attempt-od_lzdkq,1,95,30,25,16.25,100.0,100,100.0,Completed,23.65,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,15102,attempt-8fd1k6cr,1,55,37,27,4.25,100.0,100,100.0,Completed,13.6,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,15612,attempt-0sd43rd8,1,262,6,0,,13.77,13.77,100.0,Failed - Agent got blocked,65.5,vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,16486,attempt-u8uf8mhw,1,800,552,3,129.75,13.951,19.93,70.0,Failed - TickRuntime,200.0,red_light 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,16522,attempt-6w8cg1o5,2,76,45,26,7.75,70.0,100,70.0,Completed,18.85,red_light 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,17280,attempt-zf2qg9oh,1,120,50,40,6.25,100.0,100,100.0,Completed,29.85,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,17749,attempt-66w7dxjh,1,96,95,59,0.25,100.0,100,100.0,Completed,23.85,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,17965,attempt-rohkcjop,1,89,88,45,0.25,100.0,100,100.0,Completed,22.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18160,attempt-j446f2cj,1,102,101,71,0.25,100.0,100,100.0,Completed,25.35,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18174,attempt-czi9xpiu,1,197,196,114,0.25,100.0,100,100.0,Completed,49.2,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18344,attempt-_rr9v737,2,117,116,68,0.25,100.0,100,100.0,Completed,29.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18512,attempt-hxvbnt4q,1,299,39,15,0.25,29.38,29.38,100.0,Failed - TickRuntime,74.55,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18543,attempt-882dr_nj,1,375,296,15,0.25,23.01,35.4,65.0,Failed - TickRuntime,93.6,collisions_layout 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18551,attempt-swobfab4,1,800,209,15,0.25,31.85,31.85,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18857,attempt-504i9f_t,1,401,41,12,0.25,31.94,31.94,100.0,Failed - TickRuntime,100.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,18868,attempt-nfpehdj2,1,352,128,13,0.25,27.6,27.6,100.0,Failed - TickRuntime,87.8,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,19186,attempt-vtieym7j,1,716,714,503,0.0,33.14,33.14,100.0,Failed - TickRuntime,178.8,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,19324,attempt-leprs84m,1,800,794,49,0.0,30.33,30.33,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,19486,attempt-piibm_z4,1,800,799,45,0.0,31.61,31.61,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,19753,attempt-uj068605,1,774,737,569,0.25,39.42,39.42,100.0,Failed - TickRuntime,193.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,21009,attempt-kc615brn,1,150,99,82,0.0,100.0,100,100.0,Completed,37.4,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,21037,attempt-l_lhzzj8,1,109,89,60,0.0,100.0,100,100.0,Completed,27.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,21102,attempt-p8y8y6ih,1,159,115,105,0.0,100.0,100,100.0,Completed,39.6,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,21411,attempt-g9wgb68y,1,427,390,374,0.25,100.0,100,100.0,Completed,106.65,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,21503,attempt-1s3xjoji,1,800,760,72,0.0,34.64,34.64,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,22331,attempt-oa61bzva,1,87,62,40,0.25,100.0,100,100.0,Completed,21.75,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,22531,attempt-owrnbq58,1,104,77,34,0.25,100.0,100,100.0,Completed,25.8,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,22590,attempt-20g96hdq,1,336,302,265,0.75,4.992,8.32,60.0,Failed - TickRuntime,83.8,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,22606,attempt-gkmdjbmr,1,155,131,65,0.0,98.486181,100,98.4862,Completed,38.55,outside_route_lanes 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,22651,attempt-km6583le,1,204,203,144,0.25,100.0,100,100.0,Completed,50.95,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,22983,attempt-iqzqtl_0,1,124,122,63,0.25,100.0,100,100.0,Completed,30.9,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,2299,attempt-ijvauiec,2,102,68,63,0.25,100.0,100,100.0,Completed,25.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,23299,attempt-6rt86v59,1,79,78,61,0.25,100.0,100,100.0,Completed,19.6,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,23469,attempt-vgh449eu,1,110,95,56,0.25,100.0,100,100.0,Completed,27.35,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,23604,attempt-_yy17vp2,1,87,86,29,0.25,100.0,100,100.0,Completed,21.6,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24,attempt-ty1k8xkk,1,78,48,45,0.25,100.0,100,100.0,Completed,19.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24099,attempt-veor923v,2,98,33,10,0.25,56.653792,100,56.6538,Completed,24.3,collisions_vehicle 1; outside_route_lanes 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24207,attempt-ejj4k5mg,1,75,74,44,0.25,60.0,100,60.0,Completed,18.75,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24519,attempt-zm454bya,1,125,91,37,0.25,100.0,100,100.0,Completed,31.25,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24679,attempt-x1vdf3ei,1,123,107,48,0.25,100.0,100,100.0,Completed,30.7,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24721,attempt-2dhq18wr,1,120,119,107,0.25,100.0,100,100.0,Completed,29.95,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24948,attempt-eja5zq1s,2,338,282,29,0.25,30.786,51.31,60.0,Failed - TickRuntime,84.5,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,24955,attempt-9bi680xt,1,800,203,13,0.25,32.34,32.34,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,25134,attempt-6he4ty1l,1,312,300,121,0.25,100.0,100,100.0,Completed,77.9,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,25612,attempt-t1mas6wx,1,84,44,27,0.25,70.0,100,70.0,Completed,20.95,yield_emergency_vehicle_infractions 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,25774,attempt-ied5uevk,1,325,317,310,0.0,48.54,48.54,100.0,Failed - TickRuntime,81.1,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26023,attempt-u232nvjf,1,80,25,21,0.25,60.0,100,60.0,Completed,19.85,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,2608,attempt-29d6x2dj,1,800,73,57,0.25,23.6535,36.39,65.0,Failed - TickRuntime,200.0,collisions_layout 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26153,attempt-8mjjuxoz,1,319,283,260,0.25,26.91,44.85,60.0,Failed - TickRuntime,79.75,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26365,attempt-c0xce60i,1,133,126,78,0.0,100.0,100,100.0,Completed,33.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26370,attempt-k1f3ve04,1,88,76,39,0.0,100.0,100,100.0,Completed,21.8,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,2667,attempt-phcqx_re,1,321,306,292,0.25,26.958,44.93,60.0,Failed - TickRuntime,80.15,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26723,attempt-mzfbt8ni,1,136,88,43,0.75,89.597536,100,89.5975,Completed,33.9,outside_route_lanes 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26828,attempt-_0ut6il8,1,121,55,28,0.25,100.0,100,100.0,Completed,30.25,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,26872,attempt-j8gmssgh,2,800,759,742,0.25,28.224,47.04,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,27297,attempt-tvef4nk3,1,266,57,21,0.25,36.87,36.87,100.0,Failed - Agent got blocked,66.45,vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,27392,attempt-qx1exnat,1,288,287,287,0.25,25.19,25.19,100.0,Failed - TickRuntime,71.8,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,27787,attempt-unfph7yo,1,323,3,0,,20.874,29.82,70.0,Failed - Agent got blocked,80.75,red_light 1; vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,27916,attempt-4pqwx9h9,1,102,41,16,17.25,70.0,100,70.0,Completed,25.3,red_light 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,28,attempt-4m6bho8a,1,77,43,42,0.25,100.0,100,100.0,Completed,19.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,28147,attempt-x8yoshei,1,120,56,35,0.25,100.0,100,100.0,Completed,29.85,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,29629,attempt-puxwkz2k,4,800,92,63,0.25,23.9785,36.89,65.0,Failed - TickRuntime,200.0,collisions_layout 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,29770,attempt-p358tt3j,2,554,54,30,0.25,30.37,30.37,100.0,Failed - TickRuntime,138.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,30202,attempt-fun1euek,2,706,55,31,0.25,31.85,31.85,100.0,Failed - TickRuntime,176.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,30283,attempt-h2yh7jmq,1,413,101,51,0.25,22.672,34.88,65.0,Failed - TickRuntime,103.25,collisions_layout 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,30596,attempt-v5qqqnj_,4,800,783,82,0.0,34.64,34.64,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,30691,attempt-5i9epodu,1,329,326,64,0.0,33.36,33.36,100.0,Failed - TickRuntime,82.25,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,30939,attempt-n9vubxzb,1,800,758,673,0.25,36.39,36.39,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,31100,attempt-kn88v9za,1,423,423,65,0.0,33.9,33.9,100.0,Failed - TickRuntime,105.55,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,32517,attempt-6fxba7gk,1,99,98,54,0.25,100.0,100,100.0,Completed,24.65,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,334,attempt-m6u7x01i,1,406,372,364,0.25,28.278,47.13,60.0,Failed - TickRuntime,101.5,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,34436,attempt-q2n70foq,5,800,8,7,0.25,20.32,20.32,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,34867,attempt-qx3y3pz6,1,163,57,32,0.25,60.0,100,60.0,Completed,40.75,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,35243,attempt-1jq4ozq8,1,800,298,182,0.25,46.16,46.16,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,35330,attempt-rc9j9hgk,1,357,113,75,0.25,60.0,100,60.0,Completed,89.25,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,35418,attempt-_q461pkk,1,93,54,34,0.25,94.609483,100,94.6095,Completed,23.05,outside_route_lanes 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,36792,attempt-pdum74hu,1,124,33,9,0.25,58.579402,100,58.57940000000001,Completed,30.85,collisions_vehicle 1; outside_route_lanes 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,37391,attempt-vk2z09od,1,78,35,8,0.25,60.0,100,60.0,Completed,19.5,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,3816,attempt-n7kvghkj,1,101,38,36,0.25,100.0,100,100.0,Completed,25.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,4,attempt-zniw0uak,1,77,46,45,0.25,100.0,100,100.0,Completed,19.05,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,4027,attempt-ajd34ifp,1,306,257,257,0.25,39.49,39.49,100.0,Failed - TickRuntime,76.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,4104,attempt-2ruqof5u,1,800,757,634,0.25,41.47,41.47,100.0,Failed - TickRuntime,200.0,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,4582,attempt-x66mrtev,1,274,30,2,0.25,15.58,15.58,100.0,Failed - TickRuntime,68.3,,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,469,attempt-orpgab4q,1,60,19,10,0.25,70.0,100,70.0,Completed,14.85,yield_emergency_vehicle_infractions 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,4721,attempt-nsz43ubv,2,800,743,704,0.25,17.8836,42.58,42.0,Failed - TickRuntime,200.0,collisions_vehicle 1; red_light 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,6673,attempt-5q59mnnd,1,263,9,9,0.25,15.89,15.89,100.0,Failed - Agent got blocked,65.55,vehicle_blocked 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,6951,attempt-3efjetr2,1,800,702,699,0.25,19.656,40.95,48.0,Failed - TickRuntime,200.0,collisions_vehicle 1; stop_infraction 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,6999,attempt-inplg7zj,1,306,280,257,0.25,28.182,46.97,60.0,Failed - TickRuntime,76.3,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,7165,attempt-rckjun5z,1,800,772,21,0.25,22.77,37.95,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,7616,attempt-o7ap_mkl,1,800,768,692,0.25,27.354,45.59,60.0,Failed - TickRuntime,200.0,collisions_vehicle 1,,,,,
+b2d,true,true,frozen.json,3263a69deb9f,9102,attempt-ykfflb57,1,374,28,7,0.25,43.57,43.57,100.0,Failed - Agent got blocked,93.3,vehicle_blocked 1,,,,,
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0010-easy-00,attempt-zez7kbru,1,400,393,315,1.75,45.39283025246236,47.004410024739165,96.5714285714285,,100.0,,1.0,1.0,1.0,0.88,46.802962553204566
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0010-extreme-01,attempt-ng7p8yfi,1,286,278,226,2.0,43.22911680123684,47.11197160374314,91.75824175824177,,71.5,,0.958041958041958,1.0,0.9370629370629371,0.9370629370629371,40.70885641553599
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0010-hard-00,attempt-cojplmfh,1,64,57,38,1.75,42.1933102460087,44.47671291814564,94.86607142857143,,16.0,,0.953125,1.0,0.953125,0.96875,41.58861467670761
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0010-medium-00,attempt-279nm269,1,400,393,335,1.75,46.407731372639404,47.16575239324513,98.39285714285714,,100.0,,1.0,1.0,0.9925,0.9625,44.87484441985894
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0010-medium-01,attempt-5do2turd,1,400,400,399,0.0,14.11908987538223,14.14434763902334,99.82142857142857,,100.0,,1.0,1.0,0.9975,1.0,14.14434763902334
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0062-easy-00,attempt-x448rp14,1,56,0,0,,91.58163265306123,100.0,91.58163265306123,,14.0,,0.9642857142857143,1.0,0.9285714285714286,0.9642857142857143,86.73469387755104
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0062-extreme-00,attempt-2121vmrm,1,36,36,36,0.0,7.647976313215428,12.514870330716155,61.111111111111114,,9.0,,0.6111111111111112,1.0,0.6111111111111112,1.0,11.573902636677346
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0062-extreme-01,attempt-3n8a0kpt,1,56,0,0,,89.03061224489797,100.0,89.03061224489797,,14.0,,0.9464285714285714,1.0,0.8928571428571429,0.9642857142857143,84.69387755102042
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0062-hard-00,attempt-ec15hbul,1,74,30,29,0.0,99.61389961389962,100.0,99.61389961389962,,18.5,,1.0,1.0,1.0,0.9864864864864865,89.18918918918921
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0064-medium-00,attempt-uw57cza2,1,400,400,398,0.0,32.67306922769107,33.14659197012138,98.57142857142857,,100.0,,1.0,1.0,0.98,1.0,33.14659197012138
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0064-medium-02,attempt-r6ie4t_f,1,40,11,8,0.0,85.71428571428571,100.0,85.71428571428571,,10.0,,0.875,1.0,0.9,1.0,92.85714285714286
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0071-extreme-00,attempt-heqn5g_m,1,28,26,20,0.5,11.368695541563318,28.938497742161168,39.28571428571429,,7.0,,0.42857142857142855,1.0,0.39285714285714285,0.9642857142857143,26.18245033814582
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0071-extreme-01,attempt-x2bn0lpl,1,52,41,33,0.0,53.7107743747698,72.95045474782167,73.62637362637362,,13.0,,0.75,1.0,0.8269230769230769,1.0,65.23082990678233
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0071-medium-00,attempt-4spzjttf,1,107,56,48,1.25,99.06542056074767,100.0,99.06542056074767,,26.75,,1.0,1.0,0.9906542056074766,0.9906542056074766,91.00529100529101
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0166-easy-00,attempt-5aqehv73,1,50,0,0,,100.0,100.0,100.0,,12.5,,1.0,1.0,1.0,1.0,87.42857142857143
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0166-extreme-00,attempt-47yo_f7e,1,21,3,3,4.5,10.905364281411593,39.09972071628059,27.89115646258503,,5.25,,0.38095238095238093,1.0,0.2857142857142857,1.0,24.67006188051038
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0166-extreme-01,attempt-fpnsz98y,1,47,0,0,,97.87234042553192,100.0,97.87234042553192,,11.75,,0.9787234042553191,1.0,0.9787234042553191,1.0,88.0952380952381
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0166-hard-01,attempt-6067x5r5,1,31,27,18,1.0,6.932757151361581,22.123651497727394,31.33640552995392,,7.75,,0.45161290322580644,1.0,0.25806451612903225,1.0,18.963129855194914
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0166-medium-00,attempt-at59soy9,1,400,400,398,0.0,24.095065987623894,24.095065987623894,100.0,,100.0,,1.0,1.0,1.0,1.0,24.095065987623894
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0167-medium-00,attempt-3lsk6zu1,1,400,400,400,0.0,11.748477929984778,11.748477929984778,100.0,,100.0,,1.0,1.0,1.0,1.0,11.748477929984778
+hugsim,image,image,frozen.json,3263a69deb9f,scene-028-easy-00,attempt-gp486t9t,1,33,0,0,,98.26839826839827,100.0,98.26839826839827,,8.25,,1.0,1.0,1.0,0.9393939393939394,81.5126050420168
+hugsim,image,image,frozen.json,3263a69deb9f,scene-028-hard-01,attempt-dfz27w2o,1,25,25,11,0.0,3.2318213187778397,12.033377250768556,26.85714285714285,,6.25,,0.44,1.0,0.2,0.96,10.559902485368324
+hugsim,image,image,frozen.json,3263a69deb9f,scene-028-medium-00,attempt-o9qbsnvr,1,74,25,8,0.0,97.68339768339769,100.0,97.68339768339769,,18.5,,1.0,1.0,1.0,0.918918918918919,91.5057915057915
+hugsim,image,image,frozen.json,3263a69deb9f,scene-038-easy-00,attempt-ls6d91r_,1,31,0,0,,93.54838709677419,100.0,93.54838709677419,,7.75,,0.967741935483871,1.0,0.9354838709677419,0.967741935483871,80.35714285714286
+hugsim,image,image,frozen.json,3263a69deb9f,scene-038-extreme-01,attempt-nfh_tm4p,1,32,0,0,,79.91071428571428,100.0,79.91071428571428,,8.0,,0.84375,1.0,0.84375,1.0,80.35714285714286
+hugsim,image,image,frozen.json,3263a69deb9f,scene-038-hard-01,attempt-sy1wkuda,1,17,10,10,0.0,8.680151902658295,21.519543258673693,40.33613445378151,,4.25,,0.5294117647058824,1.0,0.35294117647058826,1.0,16.29336846728151
+hugsim,image,image,frozen.json,3263a69deb9f,scene-038-medium-01,attempt-w76ts1vf,1,77,62,30,0.0,100.0,100.0,100.0,,19.25,,1.0,1.0,1.0,1.0,98.53479853479854
+hugsim,image,image,frozen.json,3263a69deb9f,scene-038-medium-02,attempt-0ffdala2,1,69,27,15,0.0,98.75776397515527,100.0,98.75776397515527,,17.25,,1.0,1.0,1.0,0.9565217391304348,92.65306122448979
+hugsim,image,image,frozen.json,3263a69deb9f,scene-040-medium-00,attempt-_8wm7gc8,1,400,400,390,0.0,28.294429576766785,28.44682327287145,99.46428571428572,,100.0,,1.0,1.0,0.9925,1.0,28.44682327287145
+hugsim,image,image,frozen.json,3263a69deb9f,scene-040-medium-01,attempt-ilds996u,1,400,400,375,0.0,72.8516205768659,72.8516205768659,100.0,,100.0,,1.0,1.0,1.0,1.0,72.8516205768659
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0528-easy-00,attempt-4cwnwawi,1,32,0,0,,92.85714285714286,100.0,92.85714285714286,,8.0,,1.0,0.9375,1.0,0.96875,70.53571428571429
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0528-extreme-00,attempt-kb9gjv6j,1,21,21,21,0.0,3.813060561348828,20.759996389565842,18.36734693877551,,5.25,,0.2857142857142857,1.0,0.14285714285714285,1.0,16.311425734658876
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0528-extreme-01,attempt-7ec3v_1b,1,36,3,3,7.25,97.22222222222221,100.0,97.22222222222221,,9.0,,0.9722222222222222,1.0,1.0,0.9722222222222222,77.77777777777779
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0528-hard-01,attempt-fmffchmp,1,46,13,13,0.0,83.85093167701862,100.0,83.85093167701862,,11.5,,0.8695652173913043,1.0,0.8695652173913043,1.0,86.95652173913045
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0528-medium-00,attempt-k819j6f_,1,400,400,400,0.0,20.1281704124921,20.1281704124921,100.0,,100.0,,1.0,1.0,1.0,1.0,20.027529560429638
+hugsim,image,image,frozen.json,3263a69deb9f,scene-053-extreme-00,attempt-3rpvbuyj,1,25,20,8,1.25,6.210678210678211,23.62758014931928,26.285714285714285,,6.25,,0.32,1.0,0.24,0.96,20.01111379993368
+hugsim,image,image,frozen.json,3263a69deb9f,scene-053-extreme-01,attempt-of2imer0,1,39,0,0,,91.57509157509158,100.0,91.57509157509158,,9.75,,0.9230769230769231,1.0,0.9743589743589743,0.9487179487179487,84.28571428571429
+hugsim,image,image,frozen.json,3263a69deb9f,scene-053-hard-00,attempt-219dirt7,1,29,29,22,0.0,7.324476289993533,16.161616161616163,45.320197044334975,,7.25,,0.5517241379310345,1.0,0.41379310344827586,1.0,14.574314574314576
+hugsim,image,image,frozen.json,3263a69deb9f,scene-053-medium-02,attempt-i53h9mw0,1,115,115,68,0.0,97.26708074534163,100.0,97.26708074534163,,28.75,,0.991304347826087,1.0,0.9652173913043478,1.0,100.0
+hugsim,image,image,frozen.json,3263a69deb9f,scene-0661-medium-02,attempt-u7cjx1mf,1,56,14,10,0.0,91.83673469387756,100.0,91.83673469387756,,14.0,,0.9285714285714286,1.0,0.9464285714285714,0.9285714285714286,92.85714285714286
+hugsim,image,image,frozen.json,3263a69deb9f,scene-100613054308-easy-00,attempt-qxuqb7ib,1,162,162,43,0.0,98.41269841269839,100.0,98.41269841269839,,40.5,,1.0,1.0,1.0,0.9444444444444444,99.29453262786596
+hugsim,image,image,frozen.json,3263a69deb9f,scene-100613054308-extreme-00,attempt-lon8e79j,1,27,27,17,0.0,10.054041415409912,22.095509622238062,45.50264550264551,,6.75,,0.48148148148148145,1.0,0.4444444444444444,1.0,19.359875097580016
+hugsim,image,image,frozen.json,3263a69deb9f,scene-100613054308-hard-00,attempt-uonn84c0,1,163,160,54,0.0,90.62226117440838,100.0,90.62226117440838,,40.75,,0.9202453987730062,1.0,0.9447852760736196,0.950920245398773,97.90940766550523
+hugsim,image,image,frozen.json,3263a69deb9f,scene-100613054308-hard-01,attempt-f940njwl,1,30,30,13,0.0,16.46471846044191,23.521026372059872,70.0,,7.5,,0.7,1.0,0.7333333333333333,1.0,21.420934731697383
+hugsim,image,image,frozen.json,3263a69deb9f,scene-100613054308-medium-02,attempt-oqc_3dlh,1,400,400,351,0.0,22.966658747129166,22.966658747129166,100.0,,100.0,,1.0,1.0,1.0,1.0,22.966658747129166
+hugsim,image,image,frozen.json,3263a69deb9f,scene-102751446607-easy-00,attempt-cuqcfljh,1,96,73,10,1.25,100.0,100.0,100.0,,24.0,,1.0,1.0,1.0,1.0,98.80952380952381
+hugsim,image,image,frozen.json,3263a69deb9f,scene-102751446607-extreme-00,attempt-qk5m_y6w,1,19,19,9,0.0,1.7366303128921807,17.767063970358468,9.774436090225562,,4.75,,0.21052631578947367,1.0,0.05263157894736842,1.0,14.998170884068838
+hugsim,image,image,frozen.json,3263a69deb9f,scene-102751446607-extreme-01,attempt-ezd7d_1u,1,11,5,5,1.5,9.293416284175626,20.445515825186376,45.45454545454545,,2.75,,0.45454545454545453,1.0,0.9090909090909091,1.0,15.021195300136931
+hugsim,image,image,frozen.json,3263a69deb9f,scene-102751446607-hard-00,attempt-xn4va4kp,1,26,26,18,0.0,4.735120243356483,19.150930762019552,24.725274725274723,,6.5,,0.38461538461538464,1.0,0.19230769230769232,1.0,17.001336492813277
+hugsim,image,image,frozen.json,3263a69deb9f,scene-102751446607-hard-01,attempt-bkf982lw,1,21,17,16,0.0,3.558514607128508,19.37413508325521,18.36734693877551,,5.25,,0.2857142857142857,1.0,0.14285714285714285,1.0,16.60640149993304
+hugsim,image,image,frozen.json,3263a69deb9f,scene-1126_1326-extreme-00,attempt-h14elq5b,1,31,31,17,1.25,2.8258948093985654,10.572744373094634,26.728110599078335,,7.75,,0.5483870967741935,0.7741935483870968,0.41935483870967744,0.9354838709677419,7.018880718272909
+hugsim,image,image,frozen.json,3263a69deb9f,scene-1126_1326-hard-00,attempt-7atb_tjt,1,400,400,344,4.75,30.456175464932027,32.30200428098852,94.28571428571428,,100.0,,0.995,0.9475,0.995,0.9925,30.52539404553415
+hugsim,image,image,frozen.json,3263a69deb9f,scene-113792265837-medium-01,attempt-tp49syr0,1,109,41,22,0.25,99.47575360419397,100.0,99.47575360419397,,27.25,,1.0,1.0,1.0,0.981651376146789,93.76623376623377
+hugsim,image,image,frozen.json,3263a69deb9f,scene-113792265837-medium-02,attempt-baj6inmm,1,97,30,6,0.5,100.0,100.0,100.0,,24.25,,1.0,1.0,1.0,1.0,94.16909620991252
+hugsim,image,image,frozen.json,3263a69deb9f,scene-132384196576-easy-00,attempt-ozk0k16n,1,97,45,16,0.0,100.0,100.0,100.0,,24.25,,1.0,1.0,1.0,1.0,93.00291545189505
+hugsim,image,image,frozen.json,3263a69deb9f,scene-132384196576-extreme-00,attempt-3dg7i6f5,1,21,21,13,0.25,2.438044864632838,14.335703804041087,17.006802721088434,,5.25,,0.23809523809523808,1.0,0.14285714285714285,0.9523809523809523,12.117082977225204
+hugsim,image,image,frozen.json,3263a69deb9f,scene-132384196576-extreme-01,attempt-r9b8g5mk,1,13,13,12,0.0,8.164954660044398,15.16348722579674,53.84615384615385,,3.25,,0.5384615384615384,1.0,0.6153846153846154,1.0,12.997274764968637
+hugsim,image,image,frozen.json,3263a69deb9f,scene-132384196576-hard-00,attempt-hwkewp4n,1,23,23,14,0.5,2.8016565951458983,12.529630883846934,22.360248447204967,,5.75,,0.34782608695652173,1.0,0.17391304347826086,0.9565217391304348,10.87737186619679
+hugsim,image,image,frozen.json,3263a69deb9f,scene-132384196576-hard-01,attempt-a_q9th46,1,25,25,11,0.25,3.625906395970737,10.23441321443353,35.42857142857143,,6.25,,0.48,1.0,0.32,0.92,8.981219759604937
+hugsim,image,image,frozen.json,3263a69deb9f,scene-144248042870-medium-02,attempt-s61yg5el,1,187,177,55,4.25,93.20091673032849,100.0,93.20091673032849,,46.75,,1.0,0.9358288770053476,0.9946524064171123,1.0,92.5531914893617
+hugsim,image,image,frozen.json,3263a69deb9f,scene-152217047339-extreme-00,attempt-zef1j9l7,1,18,18,11,0.25,3.583724128425134,14.110913755673968,25.396825396825395,,4.5,,0.3333333333333333,1.0,0.2222222222222222,1.0,12.296653415658742
+hugsim,image,image,frozen.json,3263a69deb9f,scene-152217047339-hard-00,attempt-7sm3nzgr,1,35,26,10,0.25,23.78133017564634,23.78133017564634,100.0,,8.75,,1.0,1.0,1.0,1.0,23.026367312927412
+hugsim,image,image,frozen.json,3263a69deb9f,scene-152217047339-hard-01,attempt-3aj7uy9f,1,36,28,12,0.25,23.494694897892057,23.682652457075193,99.20634920634922,,9.0,,1.0,1.0,1.0,0.9722222222222222,22.93082222034265
+hugsim,image,image,frozen.json,3263a69deb9f,scene-153658214717-medium-01,attempt-kiud2_2h,1,186,152,15,0.5,94.5468509984639,100.0,94.5468509984639,,46.5,,0.956989247311828,1.0,0.9408602150537635,1.0,99.07834101382488
+hugsim,image,image,frozen.json,3263a69deb9f,scene-1560_1760-easy-00,attempt-kyfr7mpg,1,186,162,43,0.0,97.77265745007679,100.0,97.77265745007679,,46.5,,0.989247311827957,1.0,0.9838709677419355,0.9731182795698925,95.6989247311828
+hugsim,image,image,frozen.json,3263a69deb9f,scene-1560_1760-extreme-00,attempt-1js_yzps,1,25,25,25,0.0,3.3885747069912306,12.35417861923886,27.42857142857143,,6.25,,0.36,1.0,0.24,1.0,10.463232912212506
+hugsim,image,image,frozen.json,3263a69deb9f,scene-1560_1760-hard-00,attempt-st42atht,1,33,33,33,0.0,7.3496211189842855,12.392426850258175,59.3073593073593,,8.25,,0.6363636363636364,1.0,0.5757575757575758,1.0,10.917137939513156
+hugsim,image,image,frozen.json,3263a69deb9f,scene-1560_1760-medium-00,attempt-nret8zus,1,400,400,399,0.0,10.931180504330246,10.938994071524192,99.92857142857143,,100.0,,1.0,1.0,1.0,0.9975,10.938994071524192
+hugsim,image,image,frozen.json,3263a69deb9f,scene-163453191685-medium-01,attempt-cphpzb63,1,331,292,19,50.5,99.91368148467846,100.0,99.91368148467846,,82.75,,1.0,1.0,1.0,0.9969788519637462,97.93459552495696
+hugsim,image,image,frozen.json,3263a69deb9f,scene-166085257829-easy-00,attempt-b7cg5b7z,1,400,400,184,2.0,78.60422405876952,79.11280638553364,99.35714285714286,,100.0,,1.0,1.0,1.0,0.9775,78.83026064844246
+hugsim,image,image,frozen.json,3263a69deb9f,scene-166085257829-hard-00,attempt-hezjigjt,1,400,400,187,6.75,78.6013986013986,79.39535212262486,99.0,,100.0,,1.0,1.0,1.0,0.965,79.33864115682297
+hugsim,image,image,frozen.json,3263a69deb9f,scene-166085257829-medium-01,attempt-rh_bw1ek,1,400,400,152,0.0,77.14507714507715,77.7000777000777,99.28571428571429,,100.0,,1.0,1.0,1.0,0.975,77.58907758907759
+hugsim,image,image,frozen.json,3263a69deb9f,scene-166085257829-medium-02,attempt-1m3lavx5,1,400,400,183,0.0,78.08469308469309,78.47707847707848,99.5,,100.0,,1.0,1.0,1.0,0.9825,78.36496836496836
+hugsim,image,image,frozen.json,3263a69deb9f,scene-250_450-easy-00,attempt-9ynmejon,1,109,96,53,0.25,80.86500655307994,100.0,80.86500655307994,,27.25,,0.8165137614678899,0.944954128440367,0.8348623853211009,0.9724770642201835,90.64935064935065
+hugsim,image,image,frozen.json,3263a69deb9f,scene-250_450-extreme-00,attempt-q2_j25qi,1,28,28,25,0.5,0.09540351592665476,9.349544560812168,1.0204081632653061,,7.0,,0.14285714285714285,0.7857142857142857,0.0,1.0,6.054943144145022
+hugsim,image,image,frozen.json,3263a69deb9f,scene-250_450-extreme-01,attempt-qnff189b,1,21,21,10,2.75,0.0,4.213314072469002,0.0,,5.25,,0.3333333333333333,0.38095238095238093,0.19047619047619047,1.0,1.2038040207054292
+hugsim,image,image,frozen.json,3263a69deb9f,scene-250_450-hard-00,attempt-gq67c1h8,1,26,26,25,0.0,0.28176951253874327,5.698005698005698,4.945054945054945,,6.5,,0.07692307692307693,0.7692307692307693,0.038461538461538464,1.0,3.5467178324321176
+hugsim,image,image,frozen.json,3263a69deb9f,scene-250_450-hard-01,attempt-04ab_0cj,1,25,25,18,0.0,0.20544921953372658,5.136230488343164,4.0,,6.25,,0.04,0.76,0.04,1.0,2.9873993656689835
+hugsim,image,image,frozen.json,3263a69deb9f,scene-3000_3200-medium-00,attempt-mikbss6c,1,33,33,16,0.0,2.9209939594757737,9.37152228665144,31.168831168831172,,8.25,,0.5757575757575758,0.7575757575757576,0.5454545454545454,1.0,5.801418558403272
+hugsim,image,image,frozen.json,3263a69deb9f,scene-322492347634-medium-01,attempt-2ej0826o,1,251,240,172,0.0,92.88560045532157,100.0,92.88560045532157,,62.75,,0.9402390438247012,1.0,0.9243027888446215,1.0,98.4126984126984
+hugsim,image,image,frozen.json,3263a69deb9f,scene-322492347634-medium-02,attempt-lgbhvhbg,1,138,121,15,2.0,89.648033126294,100.0,89.648033126294,,34.5,,0.8985507246376812,1.0,0.8985507246376812,0.9927536231884058,95.65217391304348
+hugsim,image,image,frozen.json,3263a69deb9f,scene-342571611546-easy-00,attempt-ca373xrf,1,26,0,0,,100.0,100.0,100.0,,6.5,,1.0,1.0,1.0,1.0,78.02197802197803
+hugsim,image,image,frozen.json,3263a69deb9f,scene-342571611546-extreme-00,attempt-gbpezf_k,1,21,14,6,1.75,7.995668085118229,36.73010026601187,21.768707482993197,,5.25,,0.3333333333333333,1.0,0.19047619047619047,0.9523809523809523,31.92020618355793
+hugsim,image,image,frozen.json,3263a69deb9f,scene-342571611546-extreme-01,attempt-ornflakv,1,26,0,0,,84.61538461538461,100.0,84.61538461538461,,6.5,,0.8461538461538461,1.0,0.9615384615384616,0.9615384615384616,75.82417582417584
+hugsim,image,image,frozen.json,3263a69deb9f,scene-342571611546-hard-00,attempt-l4sbxsap,1,35,35,15,0.0,14.7024801326301,33.04685901370984,44.48979591836736,,8.75,,0.6285714285714286,1.0,0.37142857142857144,1.0,30.065187523751057
+hugsim,image,image,frozen.json,3263a69deb9f,scene-342571611546-hard-01,attempt-ltxk_gui,1,29,29,11,0.0,15.98792816167554,31.819111929609168,50.2463054187192,,7.25,,0.5517241379310345,1.0,0.4827586206896552,1.0,28.409921365722475
+hugsim,image,image,frozen.json,3263a69deb9f,scene-3600_3800-medium-00,attempt-h28ekh5f,1,54,38,35,1.75,46.93178921300849,51.720747295968536,90.74074074074075,,13.5,,1.0,0.9074074074074074,1.0,1.0,45.973997596416474
+hugsim,image,image,frozen.json,3263a69deb9f,scene-3600_3800-medium-01,attempt-3gfu807c,1,167,167,78,0.0,48.28017795004174,52.11406096361848,92.64328485885369,,41.75,,0.9880239520958084,0.9640718562874252,0.9520958083832335,1.0,49.63243901296998
+hugsim,image,image,frozen.json,3263a69deb9f,scene-3600_3800-medium-02,attempt-1lhodif9,1,112,112,35,0.0,49.24778761061946,52.03539823008849,94.64285714285714,,28.0,,1.0,0.9464285714285714,1.0,1.0,48.31858407079646
+hugsim,image,image,frozen.json,3263a69deb9f,scene-4480_4680-easy-00,attempt-7nvig0h7,1,130,92,27,0.75,93.07692307692308,100.0,93.07692307692308,,32.5,,0.9307692307692308,0.9692307692307692,0.9461538461538461,1.0,91.86813186813187
+hugsim,image,image,frozen.json,3263a69deb9f,scene-4480_4680-hard-00,attempt-bvaltry2,1,400,330,251,0.75,64.45928915485662,68.62585917627321,93.92857142857143,,100.0,,0.955,0.99,0.94,0.98,67.10628658022716
+hugsim,image,image,frozen.json,3263a69deb9f,scene-4480_4680-hard-01,attempt-3aie7h34,1,16,13,3,0.75,2.3678086269416028,9.471234507766411,25.0,,4.0,,0.25,0.75,0.375,1.0,4.810785781722622
+hugsim,image,image,frozen.json,3263a69deb9f,scene-4480_4680-medium-00,attempt-ypb72xxe,1,30,1,1,7.25,5.518572639858562,8.713535747145098,63.33333333333333,,7.5,,0.9666666666666667,0.6333333333333333,0.9666666666666667,1.0,7.551730980859086
+hugsim,image,image,frozen.json,3263a69deb9f,scene-5240_5440-extreme-00,attempt-_d1qi174,1,18,18,13,0.25,0.0,7.484520650472885,0.0,,4.5,,0.1111111111111111,0.8333333333333334,0.0,1.0,4.0630254959709955
+hugsim,image,image,frozen.json,3263a69deb9f,scene-5240_5440-hard-00,attempt-jq6bp0s4,1,24,24,16,0.25,0.5390636897066781,8.232972715520175,6.547619047619047,,6.0,,0.25,0.875,0.16666666666666666,0.9583333333333334,5.337861430941651
+hugsim,image,image,frozen.json,3263a69deb9f,scene-5980_6180-medium-01,attempt-sbrzshgh,1,114,114,30,0.0,31.932297227514983,35.09913662197926,90.9774436090226,,28.5,,1.0,0.956140350877193,0.9385964912280702,0.9912280701754386,34.48336229527787
+hugsim,image,image,frozen.json,3263a69deb9f,scene-5980_6180-medium-02,attempt-_sx2ag8x,1,83,73,6,8.0,29.63827194761082,35.14252245216712,84.33734939759037,,20.75,,1.0,0.8433734939759037,1.0,1.0,32.27374510913307
+hugsim,image,image,frozen.json,3263a69deb9f,scene-881121006469-hard-01,attempt-f3fqujlx,1,28,28,18,0.0,19.149383838667916,45.220231715408566,42.34693877551021,,7.0,,0.5,1.0,0.39285714285714285,1.0,41.34421185408783
+hugsim,image,image,frozen.json,3263a69deb9f,scene-881121006469-medium-00,attempt-jm003s4a,1,400,400,19,0.0,41.31422665529235,41.59648854182617,99.32142857142858,,100.0,,1.0,1.0,0.9925,0.995,41.59648854182617
+hugsim,image,image,frozen.json,3263a69deb9f,scene-881121006469-medium-01,attempt-3f2t5g4l,1,59,33,24,0.0,100.0,100.0,100.0,,14.75,,1.0,1.0,1.0,1.0,92.38095238095238
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0010-easy-00,attempt-eoqlfwnb,1,30,0,0,,22.158709670810357,47.97246423577498,46.190476190476204,,7.5,,0.5666666666666667,1.0,0.4666666666666667,0.9,35.12269702976383
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0010-extreme-01,attempt-vt9b3p_s,1,29,0,0,,17.565918557339597,48.18758739378294,36.45320197044335,,7.25,,0.5862068965517241,1.0,0.27586206896551724,1.0,33.559212649241694
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0010-hard-00,attempt-0un53i_7,1,30,0,0,,24.41571013691053,47.91868344627299,50.95238095238096,,7.5,,0.6,1.0,0.5,0.9,37.2225487484442
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0010-medium-00,attempt-muyo7ns9,1,29,0,0,,19.680324867760195,48.13380660428095,40.88669950738917,,7.25,,0.6551724137931034,1.0,0.3103448275862069,1.0,34.81105656202461
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0010-medium-01,attempt-7uiq5qg_,1,400,400,400,0.0,13.98300527051737,13.98300527051737,100.0,,100.0,,1.0,1.0,1.0,1.0,13.98300527051737
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0062-easy-00,attempt-u0q1m7gd,1,56,0,0,,91.58163265306123,100.0,91.58163265306123,,14.0,,0.9642857142857143,1.0,0.9285714285714286,0.9642857142857143,85.71428571428574
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0062-extreme-00,attempt-a8nou1jv,1,38,38,38,0.0,7.881051665566485,12.70521056388294,62.03007518796993,,9.5,,0.6578947368421053,1.0,0.6052631578947368,1.0,11.797695523605588
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0062-extreme-01,attempt-w72e4see,1,57,0,0,,89.72431077694236,100.0,89.72431077694236,,14.25,,0.9473684210526315,1.0,0.8947368421052632,0.9824561403508771,87.192118226601
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0062-hard-00,attempt-f3pcns_9,1,57,22,22,0.0,100.0,100.0,100.0,,14.25,,1.0,1.0,1.0,1.0,93.10344827586206
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0064-medium-00,attempt-yyl_eum2,1,400,400,400,0.0,32.399626517273575,32.399626517273575,100.0,,100.0,,1.0,1.0,1.0,1.0,32.399626517273575
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0064-medium-02,attempt-zk1rwnae,1,40,9,9,0.0,89.64285714285714,100.0,89.64285714285714,,10.0,,0.95,1.0,0.875,1.0,95.71428571428571
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0071-extreme-00,attempt-d0xi1pd0,1,24,7,7,0.5,11.938455341431872,37.84265089359537,31.547619047619047,,6.0,,0.4166666666666667,1.0,0.2916666666666667,0.9583333333333334,30.77314468270393
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0071-extreme-01,attempt-z3jz6rjo,1,56,0,0,,98.21428571428571,100.0,98.21428571428571,,14.0,,0.9821428571428571,1.0,1.0,0.9821428571428571,95.91836734693878
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0071-medium-00,attempt-xry1ogpz,1,65,4,4,1.75,96.92307692307692,100.0,96.92307692307692,,16.25,,0.9846153846153847,1.0,0.9692307692307692,0.9846153846153847,93.07359307359307
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0166-easy-00,attempt-wc8c8z71,1,51,0,0,,100.0,100.0,100.0,,12.75,,1.0,1.0,1.0,1.0,89.01098901098902
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0166-extreme-00,attempt-whttrvp_,1,21,4,4,4.25,10.56934465369303,37.8949674168994,27.89115646258503,,5.25,,0.38095238095238093,1.0,0.23809523809523808,1.0,25.263311611266264
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0166-extreme-01,attempt-pe89mrhs,1,50,0,0,,98.0,100.0,98.0,,12.5,,0.98,1.0,0.98,1.0,88.57142857142858
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0166-hard-01,attempt-8yd7t_qx,1,29,26,19,0.75,6.840603261466266,22.397459065768576,30.541871921182274,,7.25,,0.3793103448275862,1.0,0.27586206896551724,1.0,19.397799369460287
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0166-medium-00,attempt-0g0teh6z,1,400,400,400,0.0,23.76649690597448,23.76649690597448,100.0,,100.0,,1.0,1.0,1.0,1.0,23.76649690597448
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0167-medium-00,attempt-p4p9dmax,1,400,400,400,0.0,11.653348554033485,11.653348554033485,100.0,,100.0,,1.0,1.0,1.0,1.0,11.653348554033485
+hugsim,true,true,frozen.json,3263a69deb9f,scene-028-easy-00,attempt-zykn5akp,1,33,0,0,,98.26839826839827,100.0,98.26839826839827,,8.25,,1.0,1.0,1.0,0.9393939393939394,81.5126050420168
+hugsim,true,true,frozen.json,3263a69deb9f,scene-028-hard-01,attempt-d5g7aueo,1,24,24,13,0.0,2.793985402681055,14.668423364075538,19.047619047619047,,6.0,,0.25,1.0,0.16666666666666666,1.0,12.895317243143332
+hugsim,true,true,frozen.json,3263a69deb9f,scene-028-medium-00,attempt-vkg4sbng,1,50,4,4,0.0,93.42857142857143,100.0,93.42857142857143,,12.5,,0.94,1.0,0.94,0.92,86.28571428571429
+hugsim,true,true,frozen.json,3263a69deb9f,scene-038-easy-00,attempt-mtokwd_k,1,31,0,0,,93.54838709677419,100.0,93.54838709677419,,7.75,,0.967741935483871,1.0,0.9354838709677419,0.967741935483871,80.35714285714286
+hugsim,true,true,frozen.json,3263a69deb9f,scene-038-extreme-01,attempt-ipijhvcn,1,32,0,0,,79.91071428571428,100.0,79.91071428571428,,8.0,,0.84375,1.0,0.84375,1.0,80.35714285714286
+hugsim,true,true,frozen.json,3263a69deb9f,scene-038-hard-01,attempt-1gw0i7o2,1,36,7,7,0.0,85.71428571428571,100.0,85.71428571428571,,9.0,,0.9444444444444444,1.0,0.8611111111111112,0.9722222222222222,84.12698412698414
+hugsim,true,true,frozen.json,3263a69deb9f,scene-038-medium-01,attempt-_cqoedcg,1,72,43,24,0.0,99.0079365079365,100.0,99.0079365079365,,18.0,,1.0,1.0,0.9861111111111112,1.0,97.61904761904762
+hugsim,true,true,frozen.json,3263a69deb9f,scene-038-medium-02,attempt-wmun10_u,1,68,16,11,0.0,98.73949579831933,100.0,98.73949579831933,,17.0,,1.0,1.0,1.0,0.9558823529411765,93.27731092436974
+hugsim,true,true,frozen.json,3263a69deb9f,scene-040-medium-00,attempt-37g5inih,1,400,400,395,0.0,27.832221797431433,27.852116166121522,99.92857142857143,,100.0,,1.0,1.0,1.0,0.9975,27.852116166121522
+hugsim,true,true,frozen.json,3263a69deb9f,scene-040-medium-01,attempt-emit0xkg,1,400,105,56,0.0,87.0906078756213,90.99018733273863,95.71428571428578,,100.0,,1.0,1.0,1.0,0.85,90.99018733273863
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0528-easy-00,attempt-xqzt4bhu,1,31,0,0,,99.07834101382488,100.0,99.07834101382488,,7.75,,1.0,1.0,1.0,0.967741935483871,73.21428571428572
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0528-extreme-00,attempt-f1k3gk10,1,21,21,21,0.0,3.945688754787048,21.482083220507263,18.36734693877551,,5.25,,0.2857142857142857,1.0,0.14285714285714285,1.0,16.878779673255707
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0528-extreme-01,attempt-beu10rhc,1,34,0,0,,97.05882352941177,100.0,97.05882352941177,,8.5,,0.9705882352941176,1.0,1.0,0.9705882352941176,76.47058823529412
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0528-hard-01,attempt-ys_td7zp,1,44,10,10,0.0,92.20779220779221,100.0,92.20779220779221,,11.0,,0.9545454545454546,1.0,0.9090909090909091,1.0,82.46753246753246
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0528-medium-00,attempt-14ohki3b,1,400,400,400,0.0,22.29443090531636,22.29443090531636,100.0,,100.0,,1.0,1.0,1.0,1.0,22.18295875078978
+hugsim,true,true,frozen.json,3263a69deb9f,scene-053-extreme-00,attempt-zrmse3_y,1,25,17,6,1.25,7.554802685237467,24.94510320597277,30.28571428571428,,6.25,,0.36,1.0,0.28,0.96,19.599723947550036
+hugsim,true,true,frozen.json,3263a69deb9f,scene-053-extreme-01,attempt-69v1m74p,1,36,0,0,,90.87301587301587,100.0,90.87301587301587,,9.0,,0.9166666666666666,1.0,0.9722222222222222,0.9444444444444444,82.53968253968254
+hugsim,true,true,frozen.json,3263a69deb9f,scene-053-hard-00,attempt-aoueipit,1,29,29,20,0.0,5.672488431109121,16.688625384277557,33.99014778325123,,7.25,,0.41379310344827586,1.0,0.3103448275862069,1.0,14.751552795031056
+hugsim,true,true,frozen.json,3263a69deb9f,scene-053-medium-02,attempt-z1zcu24g,1,114,114,68,0.0,95.48872180451129,100.0,95.48872180451129,,28.5,,0.9736842105263158,1.0,0.9473684210526315,1.0,100.0
+hugsim,true,true,frozen.json,3263a69deb9f,scene-0661-medium-02,attempt-tmtwsvfu,1,54,6,6,0.0,97.88359788359787,100.0,97.88359788359787,,13.5,,1.0,1.0,1.0,0.9259259259259259,90.47619047619048
+hugsim,true,true,frozen.json,3263a69deb9f,scene-100613054308-easy-00,attempt-tv55e8rg,1,67,0,0,,86.99360341151386,100.0,86.99360341151386,,16.75,,1.0,1.0,0.8955223880597015,0.8059701492537313,92.43697478991596
+hugsim,true,true,frozen.json,3263a69deb9f,scene-100613054308-extreme-00,attempt-p2epvauk,1,22,14,6,3.25,12.512869248435893,25.02573849687178,50.000000000000014,,5.5,,0.5454545454545454,1.0,0.5,0.8636363636363636,22.04648391391085
+hugsim,true,true,frozen.json,3263a69deb9f,scene-100613054308-hard-00,attempt-7ketounm,1,99,33,16,5.25,90.33189033189034,100.0,90.33189033189034,,24.75,,0.9696969696969697,1.0,0.9090909090909091,0.9191919191919192,94.28571428571428
+hugsim,true,true,frozen.json,3263a69deb9f,scene-100613054308-hard-01,attempt-ot4tf_z6,1,69,4,0,,92.33954451345757,100.0,92.33954451345757,,17.25,,1.0,1.0,0.9565217391304348,0.8405797101449275,91.02040816326532
+hugsim,true,true,frozen.json,3263a69deb9f,scene-100613054308-medium-02,attempt-wsr7457r,1,105,10,0,,91.83673469387753,100.0,91.83673469387753,,26.25,,0.9809523809523809,1.0,0.9428571428571428,0.8761904761904762,95.68733153638816
+hugsim,true,true,frozen.json,3263a69deb9f,scene-102751446607-easy-00,attempt-in7f6fn6,1,89,0,0,,100.0,100.0,100.0,,22.25,,1.0,1.0,1.0,1.0,96.1904761904762
+hugsim,true,true,frozen.json,3263a69deb9f,scene-102751446607-extreme-00,attempt-jzbznayp,1,20,20,9,0.0,2.5381519957654954,17.767063970358468,14.285714285714285,,5.0,,0.25,1.0,0.1,1.0,15.459653065117108
+hugsim,true,true,frozen.json,3263a69deb9f,scene-102751446607-extreme-01,attempt-37ei3t26,1,90,0,0,,94.44444444444444,100.0,94.44444444444444,,22.5,,0.9444444444444444,1.0,0.9777777777777777,1.0,96.82539682539682
+hugsim,true,true,frozen.json,3263a69deb9f,scene-102751446607-hard-00,attempt-vvcvjw77,1,25,25,19,0.0,5.867595196643006,19.37413508325521,30.28571428571428,,6.25,,0.36,1.0,0.28,0.96,17.00179201183621
+hugsim,true,true,frozen.json,3263a69deb9f,scene-102751446607-hard-01,attempt-vt914zkx,1,17,10,10,0.0,5.569979431440447,22.856122494531494,24.36974789915966,,4.25,,0.4117647058823529,1.0,0.29411764705882354,1.0,17.958381959989033
+hugsim,true,true,frozen.json,3263a69deb9f,scene-1126_1326-extreme-00,attempt-tyly5z_1,1,31,31,18,1.25,3.0883377586953658,10.637607835506259,29.03225806451613,,7.75,,0.5483870967741935,0.7741935483870968,0.45161290322580644,0.9354838709677419,6.972549673693178
+hugsim,true,true,frozen.json,3263a69deb9f,scene-1126_1326-hard-00,attempt-tq69xa_c,1,400,386,345,4.75,30.586690017513128,32.36686774340014,94.5,,100.0,,0.995,0.9475,0.995,1.0,30.586690017513128
+hugsim,true,true,frozen.json,3263a69deb9f,scene-113792265837-medium-01,attempt-mc89si1t,1,113,42,23,0.0,99.24146649810366,100.0,99.24146649810366,,28.25,,1.0,1.0,1.0,0.9734513274336283,95.48872180451127
+hugsim,true,true,frozen.json,3263a69deb9f,scene-113792265837-medium-02,attempt-9bkc65qj,1,100,30,3,0.0,100.0,100.0,100.0,,25.0,,1.0,1.0,1.0,1.0,94.85714285714286
+hugsim,true,true,frozen.json,3263a69deb9f,scene-132384196576-easy-00,attempt-_mploggd,1,94,0,0,,99.08814589665653,100.0,99.08814589665653,,23.5,,1.0,1.0,1.0,0.9680851063829787,92.70516717325229
+hugsim,true,true,frozen.json,3263a69deb9f,scene-132384196576-extreme-00,attempt-66avuc61,1,18,11,6,1.75,1.5217836642376656,14.749595514918914,10.317460317460316,,4.5,,0.2222222222222222,1.0,0.05555555555555555,0.9444444444444444,11.58896790457915
+hugsim,true,true,frozen.json,3263a69deb9f,scene-132384196576-extreme-01,attempt-zrji_cze,1,83,0,0,,100.0,100.0,100.0,,20.75,,1.0,1.0,1.0,1.0,95.23809523809523
+hugsim,true,true,frozen.json,3263a69deb9f,scene-132384196576-hard-00,attempt-jq0qw_c5,1,24,22,15,0.5,2.2842432679886118,12.379124807164088,18.452380952380953,,6.0,,0.3333333333333333,1.0,0.125,0.9166666666666666,11.01878142176144
+hugsim,true,true,frozen.json,3263a69deb9f,scene-132384196576-hard-01,attempt-vuz94dtm,1,22,21,13,0.25,1.7708896814890716,11.363208789554877,15.584415584415584,,5.5,,0.3181818181818182,1.0,0.09090909090909091,1.0,9.875169543303643
+hugsim,true,true,frozen.json,3263a69deb9f,scene-144248042870-medium-02,attempt-b8zodo58,1,64,9,1,15.5,27.898073972947756,46.119325239411786,60.49107142857143,,16.0,,0.859375,0.8125,0.8125,0.890625,30.9458675848867
+hugsim,true,true,frozen.json,3263a69deb9f,scene-152217047339-extreme-00,attempt-ddc2qteh,1,18,18,10,0.25,1.1974462832958985,13.716202881389384,8.73015873015873,,4.5,,0.16666666666666666,1.0,0.05555555555555555,0.8888888888888888,11.560799571456766
+hugsim,true,true,frozen.json,3263a69deb9f,scene-152217047339-hard-00,attempt-5r3qqfwp,1,35,19,5,0.25,23.4852970199329,23.4852970199329,100.0,,8.75,,1.0,1.0,1.0,1.0,22.739732035173127
+hugsim,true,true,frozen.json,3263a69deb9f,scene-152217047339-hard-01,attempt-9dcll_p8,1,34,20,10,0.25,23.287941582790605,23.4852970199329,99.15966386554622,,8.5,,1.0,1.0,1.0,0.9705882352941176,22.69587527136373
+hugsim,true,true,frozen.json,3263a69deb9f,scene-153658214717-medium-01,attempt-46lrxrce,1,197,144,14,11.75,96.08411892675852,100.0,96.08411892675852,,49.25,,0.9695431472081218,1.0,0.9593908629441624,0.9949238578680203,98.55699855699855
+hugsim,true,true,frozen.json,3263a69deb9f,scene-1560_1760-easy-00,attempt-vfsfktrq,1,68,0,0,,88.8655462184874,100.0,88.8655462184874,,17.0,,0.8970588235294118,1.0,0.8970588235294118,0.9705882352941176,86.5546218487395
+hugsim,true,true,frozen.json,3263a69deb9f,scene-1560_1760-extreme-00,attempt-7upymipe,1,18,18,15,0.0,1.5232509782136865,14.76381717345573,10.317460317460318,,4.5,,0.2222222222222222,1.0,0.05555555555555555,1.0,12.865612108297134
+hugsim,true,true,frozen.json,3263a69deb9f,scene-1560_1760-hard-00,attempt-riqgpb4n,1,23,23,20,0.0,2.6170342416694283,15.605278255880666,16.770186335403725,,5.75,,0.2608695652173913,1.0,0.13043478260869565,1.0,13.375952790754855
+hugsim,true,true,frozen.json,3263a69deb9f,scene-1560_1760-medium-00,attempt-kkdvrldu,1,400,391,374,0.0,14.878561866513673,14.878561866513673,100.0,,100.0,,1.0,1.0,1.0,1.0,14.878561866513673
+hugsim,true,true,frozen.json,3263a69deb9f,scene-163453191685-medium-01,attempt-5wm6svd8,1,400,7,0,,15.53212720725411,15.53212720725411,100.0,,100.0,,1.0,1.0,1.0,1.0,15.53212720725411
+hugsim,true,true,frozen.json,3263a69deb9f,scene-166085257829-easy-00,attempt-m_uq4ph2,1,84,0,0,,79.28242993178058,83.84544748181112,94.5578231292517,,21.0,,1.0,0.9880952380952381,0.9642857142857143,0.9404761904761905,75.76731466794891
+hugsim,true,true,frozen.json,3263a69deb9f,scene-166085257829-hard-00,attempt-m7nxz4wg,1,93,22,0,,75.66843930480293,83.20971957335594,90.93701996927803,,23.25,,0.978494623655914,1.0,0.9247311827956989,0.8924731182795699,74.54204045113137
+hugsim,true,true,frozen.json,3263a69deb9f,scene-166085257829-medium-01,attempt-j1xpq3v2,1,196,94,0,,82.6060148880186,83.70417461326552,98.68804664723034,,49.0,,1.0,1.0,1.0,0.9540816326530612,82.1339664314871
+hugsim,true,true,frozen.json,3263a69deb9f,scene-166085257829-medium-02,attempt-rlrsbs7w,1,143,66,0,,80.92493788615846,82.99781027053754,97.50249750249748,,35.75,,1.0,0.993006993006993,1.0,0.9370629370629371,80.07420834319963
+hugsim,true,true,frozen.json,3263a69deb9f,scene-250_450-easy-00,attempt-f63z7rbf,1,95,0,0,,81.65413533834587,100.0,81.65413533834587,,23.75,,0.8421052631578947,0.9578947368421052,0.8526315789473684,0.9263157894736842,84.82142857142857
+hugsim,true,true,frozen.json,3263a69deb9f,scene-250_450-extreme-00,attempt-kvojdims,1,28,27,25,0.5,0.29972263372665786,9.790939368404157,3.061224489795918,,7.0,,0.17857142857142858,0.8214285714285714,0.0,1.0,6.993528120288682
+hugsim,true,true,frozen.json,3263a69deb9f,scene-250_450-extreme-01,attempt-gp045fjr,1,68,0,0,,29.88527781402678,59.02652381525621,50.63025210084034,,17.0,,0.6323529411764706,0.8088235294117647,0.6029411764705882,0.9411764705882353,39.27070768117047
+hugsim,true,true,frozen.json,3263a69deb9f,scene-250_450-hard-00,attempt-q1y_n63i,1,26,26,24,0.0,0.2897066819060318,5.8585129007664225,4.945054945054945,,6.5,,0.07692307692307693,0.7692307692307693,0.038461538461538464,1.0,3.586844633122299
+hugsim,true,true,frozen.json,3263a69deb9f,scene-250_450-hard-01,attempt-v35u37md,1,24,24,20,0.0,0.22069740379599534,5.296737691103889,4.166666666666666,,6.0,,0.041666666666666664,0.75,0.041666666666666664,0.9583333333333334,3.0267072520593645
+hugsim,true,true,frozen.json,3263a69deb9f,scene-3000_3200-medium-00,attempt-olwgnuic,1,400,398,395,0.0,7.232472324723246,7.380073800738007,98.0,,100.0,,1.0,0.98,1.0,1.0,7.195571955719557
+hugsim,true,true,frozen.json,3263a69deb9f,scene-322492347634-medium-01,attempt-5vwohzo8,1,203,185,131,0.0,90.4292751583392,100.0,90.4292751583392,,50.75,,0.9211822660098522,0.9901477832512315,0.9113300492610837,1.0,95.79831932773108
+hugsim,true,true,frozen.json,3263a69deb9f,scene-322492347634-medium-02,attempt-463m4nqx,1,121,89,13,2.0,88.19362455726093,100.0,88.19362455726093,,30.25,,0.8842975206611571,1.0,0.8842975206611571,0.9917355371900827,92.0374707259953
+hugsim,true,true,frozen.json,3263a69deb9f,scene-342571611546-easy-00,attempt-f0hjwlmo,1,26,0,0,,100.0,100.0,100.0,,6.5,,1.0,1.0,1.0,1.0,78.02197802197803
+hugsim,true,true,frozen.json,3263a69deb9f,scene-342571611546-extreme-00,attempt-y86vpdpk,1,22,12,5,2.5,8.705842959986605,37.24166155105382,23.376623376623375,,5.5,,0.36363636363636365,1.0,0.18181818181818182,0.9545454545454546,29.704658618102446
+hugsim,true,true,frozen.json,3263a69deb9f,scene-342571611546-extreme-01,attempt-p3jxiai7,1,26,0,0,,84.61538461538461,100.0,84.61538461538461,,6.5,,0.8461538461538461,1.0,0.9615384615384616,0.9615384615384616,75.82417582417584
+hugsim,true,true,frozen.json,3263a69deb9f,scene-342571611546-hard-00,attempt-f1elkrix,1,34,34,16,0.0,16.2702281649308,33.96766932678535,47.899159663865554,,8.5,,0.6470588235294118,1.0,0.4117647058823529,1.0,31.54140723201497
+hugsim,true,true,frozen.json,3263a69deb9f,scene-342571611546-hard-01,attempt-3_ayco5f,1,31,26,12,0.0,15.263385696463583,33.456108041743406,45.622119815668206,,7.75,,0.5483870967741935,1.0,0.41935483870967744,1.0,30.363526626120063
+hugsim,true,true,frozen.json,3263a69deb9f,scene-3600_3800-medium-00,attempt-enpnj2a5,1,47,0,0,,45.15240904621436,51.760078662733534,87.2340425531915,,11.75,,1.0,0.8723404255319149,1.0,1.0,41.59292035398231
+hugsim,true,true,frozen.json,3263a69deb9f,scene-3600_3800-medium-01,attempt-ey1idfef,1,166,166,88,0.0,49.85521521399547,51.9567354965585,95.9552495697074,,41.5,,1.0,0.963855421686747,0.9939759036144579,1.0,49.452796436483396
+hugsim,true,true,frozen.json,3263a69deb9f,scene-3600_3800-medium-02,attempt-8enjpmq1,1,111,111,29,0.0,49.22267400143506,52.03539823008849,94.5945945945946,,27.75,,1.0,0.9459459459459459,1.0,1.0,48.31858407079646
+hugsim,true,true,frozen.json,3263a69deb9f,scene-4480_4680-easy-00,attempt-v359_t52,1,126,0,0,,83.44671201814057,100.0,83.44671201814057,,31.5,,0.8888888888888888,0.9761904761904762,0.8492063492063492,0.9047619047619048,91.83673469387755
+hugsim,true,true,frozen.json,3263a69deb9f,scene-4480_4680-hard-00,attempt-3h5jytaf,1,16,0,0,,2.5321055520763265,14.179791091627427,17.857142857142858,,4.0,,0.3125,0.75,0.3125,0.9375,8.102737766644244
+hugsim,true,true,frozen.json,3263a69deb9f,scene-4480_4680-hard-01,attempt-on92u8rv,1,15,0,0,,4.100851251362698,12.664393570384803,32.38095238095238,,3.75,,0.4666666666666667,0.8,0.3333333333333333,1.0,8.040884806593525
+hugsim,true,true,frozen.json,3263a69deb9f,scene-4480_4680-medium-00,attempt-k4uvt31e,1,30,0,0,,5.228121448287059,8.713535747145098,60.0,,7.5,,0.9666666666666667,0.6,1.0,1.0,7.551730980859086
+hugsim,true,true,frozen.json,3263a69deb9f,scene-5240_5440-extreme-00,attempt-2h2y812g,1,16,14,12,0.5,0.13729721323107727,7.688643940940327,1.7857142857142856,,4.0,,0.125,0.8125,0.0,1.0,3.90534295412842
+hugsim,true,true,frozen.json,3263a69deb9f,scene-5240_5440-hard-00,attempt-4v_owpx6,1,23,22,13,0.25,1.5721296905566988,8.437096005987616,18.633540372670808,,5.75,,0.34782608695652173,0.8695652173913043,0.2608695652173913,0.9565217391304348,5.37748976205804
+hugsim,true,true,frozen.json,3263a69deb9f,scene-5980_6180-medium-01,attempt-12sq4u2w,1,112,112,33,0.0,31.293745534137134,35.09913662197926,89.15816326530616,,28.0,,0.9642857142857143,0.9553571428571429,0.9285714285714286,0.9910714285714286,34.4723663251582
+hugsim,true,true,frozen.json,3263a69deb9f,scene-5980_6180-medium-02,attempt-s8dphg65,1,82,78,12,5.5,30.03675097274206,35.18590828235498,85.36585365853658,,20.5,,0.9878048780487805,0.8658536585365854,0.9878048780487805,1.0,32.97912657823516
+hugsim,true,true,frozen.json,3263a69deb9f,scene-881121006469-hard-01,attempt-vf24e7r3,1,30,30,17,0.0,13.59183187387138,46.03684989537079,29.523809523809526,,7.5,,0.36666666666666664,1.0,0.26666666666666666,1.0,41.51537356636116
+hugsim,true,true,frozen.json,3263a69deb9f,scene-881121006469-medium-00,attempt-ggndi7r_,1,400,400,18,0.0,41.41377022405962,41.44337263308325,99.92857142857143,,100.0,,1.0,1.0,1.0,0.9975,41.44337263308325
+hugsim,true,true,frozen.json,3263a69deb9f,scene-881121006469-medium-01,attempt-cydyoyqq,1,67,33,23,0.0,100.0,100.0,100.0,,16.75,,1.0,1.0,1.0,1.0,93.27731092436974

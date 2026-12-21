@@ -1,0 +1,13 @@
+benchmark,who,arms,solved_by_any,solved_by_all,unsolved
+b2d,"DrivoR, any run",5,41,25,59
+b2d,driver,3,41,10,59
+b2d,critic,3,44,31,56
+b2d,engineer,4,47,27,53
+b2d,any agent,10,53,8,47
+b2d,any system,15,54,8,46
+hugsim,"DrivoR, any run",5,23,17,77
+hugsim,driver,3,29,6,71
+hugsim,critic,3,35,18,65
+hugsim,engineer,4,45,12,55
+hugsim,any agent,10,53,3,47
+hugsim,any system,15,53,3,47

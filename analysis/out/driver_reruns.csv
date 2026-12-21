@@ -1,0 +1,9 @@
+reason,model,runs,scored_by_repetition
+network,Claude Opus 5.5,3,3
+network,DeepSeek V4.1 Flash,8,6
+network,GPT-6.2 Sol,4,4
+simulator or evaluator stopped,DeepSeek V4.1 Flash,4,4
+simulator or evaluator stopped,GPT-6.2 Sol,6,6
+simulator slow,Claude Opus 5.5,2,1
+simulator slow,DeepSeek V4.1 Flash,3,3
+simulator slow,GPT-6.2 Sol,2,2

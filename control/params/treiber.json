@@ -1,0 +1,36 @@
+{
+  "note": "IDM values of Treiber, Hennecke and Helbing 2000 (Phys. Rev. E 62, 1805), table I",
+  "rule": {
+    "gap_m": 2.0,
+    "headway_s": 1.6,
+    "accel_mps2": 0.73,
+    "decel_mps2": 1.67,
+    "max_decel_mps2": 4.0,
+    "margin_m": 0.2,
+    "range_m": 60.0
+  },
+  "picture": {
+    "min_score": 0.5,
+    "car": [
+      1.75,
+      1.55,
+      4.5
+    ],
+    "cycle": [
+      0.7,
+      1.5,
+      1.8
+    ],
+    "across_ratio": 1.45
+  },
+  "tracker": {
+    "noise_share": 0.05,
+    "noise_floor_m": 0.2,
+    "lead_accel_mps2": 3.0,
+    "start_speed_sd": 3.0,
+    "hold_s": 0.5,
+    "jump_share": 0.25,
+    "jump_floor_m": 2.0,
+    "start_speed_share": 0.5
+  }
+}

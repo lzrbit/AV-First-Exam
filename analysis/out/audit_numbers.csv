@@ -1,0 +1,182 @@
+name,value,lo,hi,p,n
+A b2d share of reviews while standing,69.58649141322077,,,,20846.0
+A b2d rejected while standing,29.939335447401074,,,,
+A b2d rejected while moving,62.91798107255521,,,,
+A b2d rejection share while moving (>=0.1) vs DrivoR score,-0.33938208620352806,-0.5120876642788575,-0.14700558382266765,,100.0
+A b2d rejection share while moving (>=0.5) vs DrivoR score,-0.35570453397384755,-0.5245166396573113,-0.16522851518203116,,100.0
+A b2d rejection share while moving (>=1.0) vs DrivoR score,-0.3900470653127656,-0.5495815404603388,-0.20511117229810275,,100.0
+A b2d rejection share of all reviews vs DrivoR score,0.2189204270358185,0.010863377385551706,0.4170214352494457,,100.0
+A b2d share of reviews while standing vs DrivoR score,-0.6870172331732651,-0.7851574766560634,-0.5537043512631549,,100.0
+A b2d rejected while moving on tests where DrivoR scores <20,65.63360981215446,,,,6.0
+A b2d rejected while moving on tests where DrivoR scores >=90,49.73564328857327,,,,29.0
+A hugsim share of reviews while standing,0.0,,,,3466.0
+A hugsim rejected while standing,,,,,
+A hugsim rejected while moving,31.852279284477785,,,,
+A hugsim rejection share while moving (>=0.1) vs DrivoR score,,,,,0.0
+A hugsim rejection share while moving (>=0.5) vs DrivoR score,,,,,0.0
+A hugsim rejection share while moving (>=1.0) vs DrivoR score,,,,,0.0
+A hugsim rejection share of all reviews vs DrivoR score,-0.6440949619935269,-0.7552602648579478,-0.5023984877682048,,100.0
+A hugsim share of reviews while standing vs DrivoR score,,,,,100.0
+A hugsim rejected while moving on tests where DrivoR scores <20,55.34015089776134,,,,54.0
+A hugsim rejected while moving on tests where DrivoR scores >=90,18.278471708292734,,,,20.0
+B b2d share of steps off the DrivoR plan vs DrivoR score,-0.44874579209404486,-0.6007413978086314,-0.2760150617467848,,
+B b2d same without stops,-0.1860896575308814,-0.3876646790612795,0.028099852378904153,,
+B b2d stops only,-0.46090580447921004,-0.6014617488631673,-0.298796954953572,,
+B b2d share of steps vs gain,0.08652815189824994,-0.11392064716124538,0.2910349935000251,,
+B b2d tests stepped in,81.0,,,,
+B b2d mean gain on tests stepped in,3.5876293086419757,-2.253720399691358,9.857294693209877,,
+B b2d mean gain on tests not stepped in,0.0,,,,
+B b2d tests not stepped in with exactly the same score,19.0,,,,
+B b2d share vs gain on tests stepped in,0.029263227853413534,-0.1767787182448008,0.23906320308210083,,81.0
+B b2d mean gain on tests stepped in on <=10% of steps,0.3348903103448278,-7.28278448275862,8.415034482758617,,29.0
+B b2d mean gain on tests stepped in on 10-50% of steps,4.816542666666668,-3.9434799922619046,14.31096600238095,,42.0
+B b2d mean gain on tests stepped in on >50% of steps,7.8591363,-12.832160499999997,28.37410473999997,,10.0
+B hugsim share of steps off the DrivoR plan vs DrivoR score,-0.5486689895209724,-0.6863477008425352,-0.38359786247958855,,
+B hugsim same without stops,-0.3088952991351372,-0.4826302498080331,-0.11896852099040113,,
+B hugsim stops only,-0.46041972463760544,-0.6111051442037173,-0.2803494758164399,,
+B hugsim share of steps vs gain,0.487888040664376,0.30939653506449144,0.6478694017699587,,
+B hugsim tests stepped in,62.0,,,,
+B hugsim mean gain on tests stepped in,14.94467741935484,7.423036290322581,22.67243951612903,,
+B hugsim mean gain on tests not stepped in,0.2789473684210527,,,,
+B hugsim tests not stepped in with exactly the same score,35.0,,,,
+B hugsim share vs gain on tests stepped in,-0.19975823568646267,-0.4347905321883336,0.06983072681486173,,62.0
+B hugsim mean gain on tests stepped in on <=10% of steps,32.781875,15.011046875,51.06253125,,16.0
+B hugsim mean gain on tests stepped in on 10-50% of steps,10.435652173913043,4.455760869565217,18.90598913043478,,23.0
+B hugsim mean gain on tests stepped in on >50% of steps,7.045217391304346,-5.47961956521739,19.757586956521735,,23.0
+B Opus orchestration: steps that execute the DrivoR plan unchanged,3.0,,,,219796.0
+B b2d tests with a scorer rejection,100.0,,,,
+B b2d scorer rejection share vs gain,0.19638260670549268,0.0009655420531885791,0.3794600050068272,,
+B b2d same on tests with a rejection only,0.19638260670549268,0.0009655420531885791,0.3794600050068272,,100.0
+B b2d mean gain on tests without a rejection,,,,,
+B hugsim tests with a scorer rejection,95.0,,,,
+B hugsim scorer rejection share vs gain,0.08786963961618754,-0.09430939894998357,0.2737701821607821,,
+B hugsim same on tests with a rejection only,0.04560322587939946,-0.146531587995891,0.23612567846014226,,95.0
+B hugsim mean gain on tests without a rejection,0.0,,,,
+C DeepSeek blocked routes: steering along the route,85.19761029411765,,,,
+C DeepSeek blocked routes: braking frames,74.25321691176471,,,,
+C DeepSeek blocked routes: steering along the route among frames without braking (lower bound),42.50780901383311,,,,
+C DeepSeek blocked routes: same (upper bound),100.0,,,,
+C DeepSeek other routes: steering along the route,70.7853222111769,,,,
+C DeepSeek other routes: braking frames,60.28612179625708,,,,
+C DeepSeek other routes: steering along the route among frames without braking (lower bound),26.437106849792134,,,,
+C DeepSeek other routes: same (upper bound),100.0,,,,
+C DeepSeek rank correlation of the two shares over routes,0.8312161098171957,,,,98.0
+C Opus blocked routes: steering along the route,92.4329944547135,,,,
+C Opus blocked routes: braking frames,68.15965804066543,,,,
+C Opus blocked routes: steering along the route among frames without braking (lower bound),76.23453430572185,,,,
+C Opus blocked routes: same (upper bound),100.0,,,,
+C Opus other routes: steering along the route,73.40206756635115,,,,
+C Opus other routes: braking frames,65.14149604281926,,,,
+C Opus other routes: steering along the route among frames without braking (lower bound),23.697435591839977,,,,
+C Opus other routes: same (upper bound),100.0,,,,
+C Opus rank correlation of the two shares over routes,0.7621300530972674,,,,99.0
+C Sol blocked routes: steering along the route,90.09088868940754,,,,
+C Sol blocked routes: braking frames,81.75830341113105,,,,
+C Sol blocked routes: steering along the route among frames without braking (lower bound),45.67878452358984,,,,
+C Sol blocked routes: same (upper bound),100.0,,,,
+C Sol other routes: steering along the route,81.57380466408998,,,,
+C Sol other routes: braking frames,57.83905849654753,,,,
+C Sol other routes: steering along the route among frames without braking (lower bound),56.295579086152195,,,,
+C Sol other routes: same (upper bound),100.0,,,,
+C Sol rank correlation of the two shares over routes,0.6608840710622936,,,,100.0
+D Direct Control DeepSeek routes with a collision,16.0,,,,23.0
+D Direct Control DeepSeek routes hitting a vehicle,6.0,,,,
+D Direct Control DeepSeek routes hitting a static object,10.0,,,,
+D Direct Control Opus routes with a collision,18.0,,,,23.0
+D Direct Control Opus routes hitting a vehicle,10.0,,,,
+D Direct Control Opus routes hitting a static object,8.0,,,,
+D Direct Control Sol routes with a collision,10.0,,,,23.0
+D Direct Control Sol routes hitting a vehicle,4.0,,,,
+D Direct Control Sol routes hitting a static object,6.0,,,,
+D deepseek_high routes with a collision,6.0,,,,23.0
+D native_collab routes with a collision,7.0,,,,23.0
+D native_ours routes with a collision,6.0,,,,23.0
+D opus_medium routes with a collision,8.0,,,,23.0
+D sol_low routes with a collision,4.0,,,,23.0
+D sol_medium routes with a collision,5.0,,,,23.0
+D gpt_high harness routes with a collision,8.0,,,,23.0
+D gpt_medium harness routes with a collision,8.0,,,,23.0
+D opus_high harness routes with a collision,8.0,,,,23.0
+D opus_medium harness routes with a collision,6.0,,,,23.0
+G HUGSIM nuscenes mean gain of the five systems,6.4601390301034005,1.7182800990940588,15.658901162658696,,26.0
+G HUGSIM nuscenes DrivoR score,41.48603938507195,,,,8.0
+G HUGSIM pandaset mean gain of the five systems,23.615057153445004,15.377222543044441,30.15363266323174,,14.0
+G HUGSIM pandaset DrivoR score,29.967043725270607,,,,4.0
+G HUGSIM waymo mean gain of the five systems,6.942808214725736,-0.034648335139164384,16.784152978528883,,37.0
+G HUGSIM waymo DrivoR score,47.118039810260115,,,,12.0
+G HUGSIM kitti360 mean gain of the five systems,1.800610041397069,-2.090495351330546,6.306229723385528,,23.0
+G HUGSIM kitti360 DrivoR score,23.563553568444743,,,,8.0
+G gain difference (HUGSIM minus B2D) critic_sol,5.918107838699019,-0.9497927818483198,13.59965129183259,,
+G gain difference (HUGSIM minus B2D) critic_opus,2.8821533225899456,-2.557396688735936,8.792293851451172,,
+G gain difference (HUGSIM minus B2D) critic_deepseek,3.9648017701062046,-2.5286320844772128,10.695254626875615,,
+G gain difference (HUGSIM minus B2D) engineer_sol,6.465720259999999,-0.5684201311960787,13.521118145860399,,
+G gain difference (HUGSIM minus B2D) engineer_opus,3.3800609700000006,-5.40682564271122,13.297087125653155,,
+G gain difference (HUGSIM minus B2D) all five,4.522168832279031,-0.4120501035492159,10.192910230167726,,
+H Direct Control Sol hours in total,30.886583333333327,,,,
+H Direct Control Sol model hours,15.979203416666666,,,,200.0
+H Direct Control Opus hours in total,27.397388888888887,,,,
+H Direct Control Opus model hours,10.632995972222224,,,,200.0
+H Direct Control DeepSeek hours in total,64.51330555555555,,,,
+H Direct Control DeepSeek model hours,50.927164166666664,,,,198.0
+H Sol orchestration hours in total,29.31335,,,,
+H Sol orchestration model hours,2.546231111111111,,,,
+H Opus orchestration hours in total,20.740680555555556,,,,
+H Opus orchestration model hours,2.6191347222222223,,,,
+H DrivoR alone (same protocol) hours in total,14.7158,,,,
+H DrivoR alone (same protocol) model hours,0.0,,,,
+I b2d DeepSeek difference between the two modes,18.188679949999997,12.061428894499997,24.5612184375,,
+I hugsim DeepSeek difference between the two modes,23.733518734493764,16.266161986530523,31.51156043063315,,
+J sol solved in both,44.0,,,,
+J sol only in Direct Control,19.0,,,,
+J sol only in Reward Scoring,27.0,,,,
+J opus solved in both,26.0,,,,
+J opus only in Direct Control,6.0,,,,
+J opus only in Reward Scoring,35.0,,,,
+J deepseek solved in both,21.0,,,,
+J deepseek only in Direct Control,6.0,,,,
+J deepseek only in Reward Scoring,44.0,,,,
+J DrivoR pairs of runs: tests solved in only one (fewest),3.0,,,,
+J DrivoR pairs of runs: tests solved in only one (most),8.0,,,,
+N number of intervals,96.0,,,,
+N intervals that exclude 0,42.0,,,,
+N intervals entirely above 0,29.0,,,,
+L B2D mean of the five systems minus mean of the five DrivoR runs,3.9890133420000002,1.8701807547499998,6.310968730199998,3.6999963000037e-05,100.0
+L B2D mean of each system minus its DrivoR run of the same protocol,3.446554666000001,0.8959737601500001,6.0455092767,0.009644990355009646,100.0
+L as the first row but resampled by scenario family,3.9890133420000002,1.629299403966756,6.974979605934063,,39.0
+L critic_sol minus mean of the five DrivoR runs,4.683910720000001,1.14929125305,8.513907635449998,0.01293998706001294,
+L critic_opus minus mean of the five DrivoR runs,4.15731329,1.3157548438500004,7.272341639749993,0.006278993721006279,
+L critic_deepseek minus mean of the five DrivoR runs,3.20956063,-0.4671226711500002,7.082438551349999,0.10623989376010624,
+L engineer_sol minus mean of the five DrivoR runs,2.870211390000001,-0.6374562376999993,6.7605758073499995,0.13245486754513244,
+L engineer_opus minus mean of the five DrivoR runs,5.0240706799999995,1.4358344170999993,8.786721655199997,0.006415993584006416,
+L without critic_sol,3.8152889974999993,1.7450147788375006,6.0001834161500005,,
+L without critic_opus,3.946938355,1.6938305602125003,6.340822988349996,,
+L without critic_deepseek,4.183876520000001,2.0512932428124997,6.476754976124999,,
+L without engineer_sol,4.26871383,2.008434775250001,6.654099663325,,
+L without engineer_opus,3.7302490075000008,1.2795013636375,6.564247140900001,,
+L three scorers minus the two DrivoR runs of the same protocol,3.3137003633333335,0.41001702758333364,6.640607174208332,0.03738096261903738,
+M b2d Sol Direct Control medium/high: SD,16.28230079252194,,,,
+M b2d Sol Direct Control medium/high: tests with the same score,66.0,,,,
+M hugsim Sol Direct Control medium/high: SD,26.1511341013708,,,,
+M hugsim Sol Direct Control medium/high: tests with the same score,2.0,,,,
+M b2d Opus Direct Control medium/high: SD,23.653405023722623,,,,
+M b2d Opus Direct Control medium/high: tests with the same score,37.0,,,,
+M hugsim Opus Direct Control medium/high: SD,20.760787204815625,,,,
+M hugsim Opus Direct Control medium/high: tests with the same score,3.0,,,,
+M b2d Sol scorer low/medium: SD,17.68493319469633,,,,
+M b2d Sol scorer low/medium: tests with the same score,60.0,,,,
+M b2d Sol/Opus scorers: SD,16.991260896991655,,,,
+M b2d Sol/Opus scorers: tests with the same score,57.0,,,,
+M hugsim Sol/Opus scorers: SD,17.015097992820074,,,,
+M hugsim Sol/Opus scorers: tests with the same score,6.0,,,,
+M b2d Sol/DeepSeek scorers: SD,19.249125670561245,,,,
+M b2d Sol/DeepSeek scorers: tests with the same score,57.0,,,,
+M hugsim Sol/DeepSeek scorers: SD,22.36487926954995,,,,
+M hugsim Sol/DeepSeek scorers: tests with the same score,6.0,,,,
+M b2d Opus/DeepSeek scorers: SD,16.012874713076986,,,,
+M b2d Opus/DeepSeek scorers: tests with the same score,57.0,,,,
+M hugsim Opus/DeepSeek scorers: SD,22.71362964920383,,,,
+M hugsim Opus/DeepSeek scorers: tests with the same score,7.0,,,,
+M b2d DrivoR SD between two runs: smallest,12.117383674852874,,,,
+M b2d DrivoR SD between two runs: largest,24.53518386578379,,,,
+M hugsim DrivoR SD between two runs: smallest,8.442363345555176,,,,
+M hugsim DrivoR SD between two runs: largest,14.836954203475251,,,,

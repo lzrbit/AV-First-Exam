@@ -1,0 +1,55 @@
+{
+  "model": "GPT-6.2 Sol medium",
+  "benchmark": "Bench2Drive",
+  "route": "26023",
+  "decision": 10,
+  "request_json": {
+    "decision_interval_s": 2.0,
+    "observation": {
+      "sequence": 10,
+      "time_s": 20.05,
+      "ego": {
+        "speed_mps": 1.57,
+        "accel_mps2": 0.18,
+        "yaw_rate_rad_s": 0.002
+      },
+      "command": "turn_left"
+    }
+  },
+  "request_image": "example_b2d_mosaic.jpg",
+  "reply": {
+    "waypoints": [
+      {
+        "t": 0.5,
+        "x": 0.78,
+        "y": 0
+      },
+      {
+        "t": 1,
+        "x": 1.54,
+        "y": -0.02
+      },
+      {
+        "t": 1.5,
+        "x": 2.28,
+        "y": -0.05
+      },
+      {
+        "t": 2,
+        "x": 3,
+        "y": -0.1
+      },
+      {
+        "t": 2.5,
+        "x": 3.7,
+        "y": -0.18
+      },
+      {
+        "t": 3,
+        "x": 4.38,
+        "y": -0.29
+      }
+    ]
+  },
+  "latency_s": 10.77
+}

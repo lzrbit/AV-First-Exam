@@ -1,0 +1,4 @@
+arm,n,four_decisions_or_fewer,longer_than_30s,mean_progress_longer_than_30s,max_progress_longer_than_30s,min_s,max_s
+driver_deepseek,11.0,8.0,0.0,,,,13.25
+driver_opus,11.0,3.0,5.0,13.959999999999999,28.02,31.75,100.0
+driver_sol,11.0,6.0,1.0,83.44,83.44,42.75,42.75

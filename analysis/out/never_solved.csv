@@ -1,0 +1,14 @@
+benchmark,type,n,solved_any_run,solved_any_ranked,solved_all_ranked,never
+b2d,emergency,15,15,14,1,0
+b2d,junction,34,19,16,0,15
+b2d,merge,19,13,13,3,6
+b2d,obstacle,29,6,6,4,23
+b2d,parking_exit,3,3,3,0,0
+hugsim,easy_00,14,14,13,3,0
+hugsim,extreme_00,14,0,0,0,14
+hugsim,extreme_01,11,9,8,0,2
+hugsim,hard_00,14,5,4,0,9
+hugsim,hard_01,12,7,5,0,5
+hugsim,medium_00,13,2,2,0,11
+hugsim,medium_01,11,9,9,0,2
+hugsim,medium_02,11,9,9,0,2

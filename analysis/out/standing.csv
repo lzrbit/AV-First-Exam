@@ -1,0 +1,5 @@
+arm,scope,routes,unfinished,within_1m,within_2m,below_01_for_59s
+critic_deepseek,all,100,49,40,45,23
+drivor_b,all,100,44,43,44,35
+critic_deepseek,obstacle,29,23,20,22,11
+drivor_b,obstacle,29,23,23,23,17

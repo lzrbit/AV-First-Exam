@@ -1,0 +1,674 @@
+[
+{
+"id": "scene-10320_10520-easy-00",
+"dataset": "kitti360",
+"scene": "0000_10320_10520",
+"type": "easy_00"
+},
+{
+"id": "scene-10320_10520-extreme-00",
+"dataset": "kitti360",
+"scene": "0000_10320_10520",
+"type": "extreme_00"
+},
+{
+"id": "scene-10320_10520-hard-00",
+"dataset": "kitti360",
+"scene": "0000_10320_10520",
+"type": "hard_00"
+},
+{
+"id": "scene-10320_10520-medium-00",
+"dataset": "kitti360",
+"scene": "0000_10320_10520",
+"type": "medium_00"
+},
+{
+"id": "scene-6580_6780-easy-00",
+"dataset": "kitti360",
+"scene": "0000_6580_6780",
+"type": "easy_00"
+},
+{
+"id": "scene-6580_6780-extreme-00",
+"dataset": "kitti360",
+"scene": "0000_6580_6780",
+"type": "extreme_00"
+},
+{
+"id": "scene-6580_6780-hard-00",
+"dataset": "kitti360",
+"scene": "0000_6580_6780",
+"type": "hard_00"
+},
+{
+"id": "scene-6580_6780-medium-00",
+"dataset": "kitti360",
+"scene": "0000_6580_6780",
+"type": "medium_00"
+},
+{
+"id": "scene-6580_6780-medium-01",
+"dataset": "kitti360",
+"scene": "0000_6580_6780",
+"type": "medium_01"
+},
+{
+"id": "scene-6580_6780-medium-02",
+"dataset": "kitti360",
+"scene": "0000_6580_6780",
+"type": "medium_02"
+},
+{
+"id": "scene-770_970-easy-00",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "easy_00"
+},
+{
+"id": "scene-770_970-extreme-00",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "extreme_00"
+},
+{
+"id": "scene-770_970-extreme-01",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "extreme_01"
+},
+{
+"id": "scene-770_970-hard-00",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "hard_00"
+},
+{
+"id": "scene-770_970-hard-01",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "hard_01"
+},
+{
+"id": "scene-770_970-medium-00",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "medium_00"
+},
+{
+"id": "scene-770_970-medium-01",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "medium_01"
+},
+{
+"id": "scene-770_970-medium-02",
+"dataset": "kitti360",
+"scene": "0000_770_970",
+"type": "medium_02"
+},
+{
+"id": "scene-8240_8440-easy-00",
+"dataset": "kitti360",
+"scene": "0000_8240_8440",
+"type": "easy_00"
+},
+{
+"id": "scene-8240_8440-extreme-00",
+"dataset": "kitti360",
+"scene": "0000_8240_8440",
+"type": "extreme_00"
+},
+{
+"id": "scene-8240_8440-hard-00",
+"dataset": "kitti360",
+"scene": "0000_8240_8440",
+"type": "hard_00"
+},
+{
+"id": "scene-8240_8440-hard-01",
+"dataset": "kitti360",
+"scene": "0000_8240_8440",
+"type": "hard_01"
+},
+{
+"id": "scene-8240_8440-medium-00",
+"dataset": "kitti360",
+"scene": "0000_8240_8440",
+"type": "medium_00"
+},
+{
+"id": "scene-8440_8640-easy-00",
+"dataset": "kitti360",
+"scene": "0000_8440_8640",
+"type": "easy_00"
+},
+{
+"id": "scene-8440_8640-extreme-00",
+"dataset": "kitti360",
+"scene": "0000_8440_8640",
+"type": "extreme_00"
+},
+{
+"id": "scene-8440_8640-hard-00",
+"dataset": "kitti360",
+"scene": "0000_8440_8640",
+"type": "hard_00"
+},
+{
+"id": "scene-8440_8640-medium-00",
+"dataset": "kitti360",
+"scene": "0000_8440_8640",
+"type": "medium_00"
+},
+{
+"id": "scene-9540_9720-easy-00",
+"dataset": "kitti360",
+"scene": "0000_9540_9720",
+"type": "easy_00"
+},
+{
+"id": "scene-9540_9720-extreme-00",
+"dataset": "kitti360",
+"scene": "0000_9540_9720",
+"type": "extreme_00"
+},
+{
+"id": "scene-9540_9720-hard-00",
+"dataset": "kitti360",
+"scene": "0000_9540_9720",
+"type": "hard_00"
+},
+{
+"id": "scene-9540_9720-hard-01",
+"dataset": "kitti360",
+"scene": "0000_9540_9720",
+"type": "hard_01"
+},
+{
+"id": "scene-9540_9720-medium-00",
+"dataset": "kitti360",
+"scene": "0000_9540_9720",
+"type": "medium_00"
+},
+{
+"id": "scene-0013-easy-00",
+"dataset": "nuscenes",
+"scene": "scene-0013",
+"type": "easy_00"
+},
+{
+"id": "scene-0013-extreme-00",
+"dataset": "nuscenes",
+"scene": "scene-0013",
+"type": "extreme_00"
+},
+{
+"id": "scene-0013-hard-00",
+"dataset": "nuscenes",
+"scene": "scene-0013",
+"type": "hard_00"
+},
+{
+"id": "scene-0013-medium-00",
+"dataset": "nuscenes",
+"scene": "scene-0013",
+"type": "medium_00"
+},
+{
+"id": "scene-0138-easy-00",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "easy_00"
+},
+{
+"id": "scene-0138-extreme-00",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "extreme_00"
+},
+{
+"id": "scene-0138-extreme-01",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "extreme_01"
+},
+{
+"id": "scene-0138-hard-00",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "hard_00"
+},
+{
+"id": "scene-0138-medium-00",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "medium_00"
+},
+{
+"id": "scene-0138-medium-01",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "medium_01"
+},
+{
+"id": "scene-0138-medium-02",
+"dataset": "nuscenes",
+"scene": "scene-0138",
+"type": "medium_02"
+},
+{
+"id": "scene-0383-easy-00",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "easy_00"
+},
+{
+"id": "scene-0383-extreme-00",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "extreme_00"
+},
+{
+"id": "scene-0383-extreme-01",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "extreme_01"
+},
+{
+"id": "scene-0383-hard-00",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "hard_00"
+},
+{
+"id": "scene-0383-medium-00",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "medium_00"
+},
+{
+"id": "scene-0383-medium-01",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "medium_01"
+},
+{
+"id": "scene-0383-medium-02",
+"dataset": "nuscenes",
+"scene": "scene-0383",
+"type": "medium_02"
+},
+{
+"id": "scene-0411-easy-00",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "easy_00"
+},
+{
+"id": "scene-0411-extreme-00",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "extreme_00"
+},
+{
+"id": "scene-0411-extreme-01",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "extreme_01"
+},
+{
+"id": "scene-0411-hard-00",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "hard_00"
+},
+{
+"id": "scene-0411-medium-00",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "medium_00"
+},
+{
+"id": "scene-0411-medium-01",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "medium_01"
+},
+{
+"id": "scene-0411-medium-02",
+"dataset": "nuscenes",
+"scene": "scene-0411",
+"type": "medium_02"
+},
+{
+"id": "scene-034-easy-00",
+"dataset": "pandaset",
+"scene": "034",
+"type": "easy_00"
+},
+{
+"id": "scene-034-extreme-00",
+"dataset": "pandaset",
+"scene": "034",
+"type": "extreme_00"
+},
+{
+"id": "scene-034-extreme-01",
+"dataset": "pandaset",
+"scene": "034",
+"type": "extreme_01"
+},
+{
+"id": "scene-034-hard-00",
+"dataset": "pandaset",
+"scene": "034",
+"type": "hard_00"
+},
+{
+"id": "scene-034-hard-01",
+"dataset": "pandaset",
+"scene": "034",
+"type": "hard_01"
+},
+{
+"id": "scene-034-medium-00",
+"dataset": "pandaset",
+"scene": "034",
+"type": "medium_00"
+},
+{
+"id": "scene-034-medium-01",
+"dataset": "pandaset",
+"scene": "034",
+"type": "medium_01"
+},
+{
+"id": "scene-034-medium-02",
+"dataset": "pandaset",
+"scene": "034",
+"type": "medium_02"
+},
+{
+"id": "scene-039-easy-00",
+"dataset": "pandaset",
+"scene": "039",
+"type": "easy_00"
+},
+{
+"id": "scene-039-extreme-00",
+"dataset": "pandaset",
+"scene": "039",
+"type": "extreme_00"
+},
+{
+"id": "scene-039-extreme-01",
+"dataset": "pandaset",
+"scene": "039",
+"type": "extreme_01"
+},
+{
+"id": "scene-039-extreme-02",
+"dataset": "pandaset",
+"scene": "039",
+"type": "extreme_02"
+},
+{
+"id": "scene-039-hard-00",
+"dataset": "pandaset",
+"scene": "039",
+"type": "hard_00"
+},
+{
+"id": "scene-039-hard-01",
+"dataset": "pandaset",
+"scene": "039",
+"type": "hard_01"
+},
+{
+"id": "scene-039-medium-00",
+"dataset": "pandaset",
+"scene": "039",
+"type": "medium_00"
+},
+{
+"id": "scene-039-medium-01",
+"dataset": "pandaset",
+"scene": "039",
+"type": "medium_01"
+},
+{
+"id": "scene-039-medium-02",
+"dataset": "pandaset",
+"scene": "039",
+"type": "medium_02"
+},
+{
+"id": "scene-131421903137-easy-00",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "easy_00"
+},
+{
+"id": "scene-131421903137-extreme-00",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "extreme_00"
+},
+{
+"id": "scene-131421903137-extreme-01",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "extreme_01"
+},
+{
+"id": "scene-131421903137-hard-00",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "hard_00"
+},
+{
+"id": "scene-131421903137-hard-01",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "hard_01"
+},
+{
+"id": "scene-131421903137-medium-00",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "medium_00"
+},
+{
+"id": "scene-131421903137-medium-01",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "medium_01"
+},
+{
+"id": "scene-131421903137-medium-02",
+"dataset": "waymo",
+"scene": "131421903137_0_200",
+"type": "medium_02"
+},
+{
+"id": "scene-148697329729-easy-00",
+"dataset": "waymo",
+"scene": "148697329729_0_200",
+"type": "easy_00"
+},
+{
+"id": "scene-148697329729-extreme-00",
+"dataset": "waymo",
+"scene": "148697329729_0_200",
+"type": "extreme_00"
+},
+{
+"id": "scene-148697329729-hard-00",
+"dataset": "waymo",
+"scene": "148697329729_0_200",
+"type": "hard_00"
+},
+{
+"id": "scene-148697329729-medium-00",
+"dataset": "waymo",
+"scene": "148697329729_0_200",
+"type": "medium_00"
+},
+{
+"id": "scene-148697329729-medium-01",
+"dataset": "waymo",
+"scene": "148697329729_0_200",
+"type": "medium_01"
+},
+{
+"id": "scene-148697329729-medium-02",
+"dataset": "waymo",
+"scene": "148697329729_0_200",
+"type": "medium_02"
+},
+{
+"id": "scene-150623512729-easy-00",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "easy_00"
+},
+{
+"id": "scene-150623512729-extreme-00",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "extreme_00"
+},
+{
+"id": "scene-150623512729-extreme-01",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "extreme_01"
+},
+{
+"id": "scene-150623512729-hard-00",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "hard_00"
+},
+{
+"id": "scene-150623512729-hard-01",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "hard_01"
+},
+{
+"id": "scene-150623512729-medium-00",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "medium_00"
+},
+{
+"id": "scene-150623512729-medium-01",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "medium_01"
+},
+{
+"id": "scene-150623512729-medium-02",
+"dataset": "waymo",
+"scene": "150623512729_0_200",
+"type": "medium_02"
+},
+{
+"id": "scene-398895700423-easy-00",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "easy_00"
+},
+{
+"id": "scene-398895700423-extreme-00",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "extreme_00"
+},
+{
+"id": "scene-398895700423-extreme-01",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "extreme_01"
+},
+{
+"id": "scene-398895700423-hard-00",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "hard_00"
+},
+{
+"id": "scene-398895700423-hard-01",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "hard_01"
+},
+{
+"id": "scene-398895700423-medium-00",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "medium_00"
+},
+{
+"id": "scene-398895700423-medium-01",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "medium_01"
+},
+{
+"id": "scene-398895700423-medium-02",
+"dataset": "waymo",
+"scene": "398895700423_0_200",
+"type": "medium_02"
+},
+{
+"id": "scene-938501362409-easy-00",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "easy_00"
+},
+{
+"id": "scene-938501362409-extreme-00",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "extreme_00"
+},
+{
+"id": "scene-938501362409-extreme-01",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "extreme_01"
+},
+{
+"id": "scene-938501362409-hard-00",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "hard_00"
+},
+{
+"id": "scene-938501362409-hard-01",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "hard_01"
+},
+{
+"id": "scene-938501362409-medium-00",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "medium_00"
+},
+{
+"id": "scene-938501362409-medium-01",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "medium_01"
+},
+{
+"id": "scene-938501362409-medium-02",
+"dataset": "waymo",
+"scene": "938501362409_0_200",
+"type": "medium_02"
+}
+]
