@@ -1,0 +1,541 @@
+{
+ "format": 2,
+ "written_by": "scripts/build.py, edit data/ and results/ instead",
+ "project": {
+  "title": "AV First Exam: Evaluating General-Purpose AI Agents in Autonomous Driving",
+  "repository": "https://github.com/lzrbit/AV-First-Exam",
+  "website": "https://lzrbit.github.io/AV-First-Exam/",
+  "paper": null,
+  "authors": [],
+  "bibtex": "@misc{avfirstexam2026,\n  title = {{AV First Exam}: Evaluating General-Purpose {AI} Agents in Autonomous Driving},\n  year  = {2026},\n  note  = {Project page},\n  url   = {https://lzrbit.github.io/AV-First-Exam/}\n}"
+ },
+ "leaderboard": {
+  "round": "First round, December 2026",
+  "updated": "2026-12-21",
+  "tests": 200,
+  "runs": 3900,
+  "never_solved": 89,
+  "baseline": {
+   "name": "DrivoR alone",
+   "mode": "specialist",
+   "note": "mean of its runs",
+   "why": "Runs 1, 3 and 5 are nearly identical in HUGSIM, so only one of them counts there.",
+   "marks": {
+    "bench2drive": {
+     "mark": 58.3405,
+     "lo": 52.3777,
+     "hi": 64.3565,
+     "solved": 33.0
+    },
+    "hugsim": {
+     "mark": 37.835,
+     "lo": 30.2397,
+     "hi": 45.6005,
+     "solved": 20.0
+    },
+    "overall": {
+     "mark": 48.0878,
+     "lo": 43.2786,
+     "hi": 53.1182,
+     "solved": 53.0
+    }
+   }
+  },
+  "controls": [
+   {
+    "mode": "specialist",
+    "name": "DrivoR + simple rule",
+    "note": "control, no agent",
+    "marks": {
+     "bench2drive": {
+      "mark": 59.8294,
+      "lo": 53.5787,
+      "hi": 66.1286,
+      "solved": 35.0,
+      "diff": 1.4889
+     },
+     "hugsim": {
+      "mark": 47.8731,
+      "lo": 40.0608,
+      "hi": 55.7401,
+      "solved": 29.0,
+      "diff": 10.038
+     },
+     "overall": {
+      "mark": 53.8512,
+      "lo": 48.8382,
+      "hi": 58.87,
+      "solved": 64.0,
+      "diff": 5.7635
+     }
+    }
+   },
+   {
+    "mode": "specialist",
+    "name": "DrivoR + simple rule",
+    "note": "control, told the true distances",
+    "variant": true,
+    "marks": {
+     "bench2drive": {
+      "mark": 60.3252,
+      "lo": 53.881,
+      "hi": 66.9151,
+      "solved": 35.0,
+      "diff": 1.9847
+     },
+     "hugsim": {
+      "mark": 49.5984,
+      "lo": 41.7706,
+      "hi": 57.5091,
+      "solved": 30.0,
+      "diff": 11.7634
+     },
+     "overall": {
+      "mark": 54.9618,
+      "lo": 49.7523,
+      "hi": 60.0867,
+      "solved": 65.0,
+      "diff": 6.874
+     }
+    }
+   }
+  ],
+  "systems": [
+   {
+    "mode": "reward-scoring",
+    "model": "GPT-6.2 Sol",
+    "maker": "OpenAI",
+    "setting": "low effort, Bench2Drive only",
+    "variant": true,
+    "marks": {
+     "bench2drive": {
+      "mark": 62.974,
+      "lo": 56.889,
+      "hi": 69.1868,
+      "solved": 37.0,
+      "diff": 4.6335
+     }
+    }
+   },
+   {
+    "mode": "reward-scoring",
+    "model": "GPT-6.2 Sol",
+    "maker": "OpenAI",
+    "setting": "medium effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 63.0244,
+      "lo": 56.8545,
+      "hi": 69.3295,
+      "solved": 39.0,
+      "diff": 4.6839
+     },
+     "hugsim": {
+      "mark": 46.7146,
+      "lo": 38.6363,
+      "hi": 54.7005,
+      "solved": 32.0,
+      "diff": 8.8795
+     },
+     "overall": {
+      "mark": 54.8695,
+      "lo": 49.6821,
+      "hi": 60.0725,
+      "solved": 71.0,
+      "diff": 6.7817
+     }
+    }
+   },
+   {
+    "mode": "system-orchestration",
+    "model": "Claude Opus 5.5",
+    "maker": "Anthropic",
+    "setting": "medium effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 63.3646,
+      "lo": 56.7336,
+      "hi": 69.7708,
+      "solved": 39.0,
+      "diff": 5.0241
+     },
+     "hugsim": {
+      "mark": 45.9314,
+      "lo": 38.4315,
+      "hi": 53.5894,
+      "solved": 28.0,
+      "diff": 8.0964
+     },
+     "overall": {
+      "mark": 54.648,
+      "lo": 49.6232,
+      "hi": 59.5808,
+      "solved": 67.0,
+      "diff": 6.5602
+     }
+    }
+   },
+   {
+    "mode": "system-orchestration",
+    "model": "GPT-6.2 Sol",
+    "maker": "OpenAI",
+    "setting": "medium effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 61.2107,
+      "lo": 54.9097,
+      "hi": 67.5465,
+      "solved": 36.0,
+      "diff": 2.8702
+     },
+     "hugsim": {
+      "mark": 46.8632,
+      "lo": 39.1375,
+      "hi": 54.6316,
+      "solved": 25.0,
+      "diff": 9.0282
+     },
+     "overall": {
+      "mark": 54.037,
+      "lo": 49.0661,
+      "hi": 59.0709,
+      "solved": 61.0,
+      "diff": 5.9492
+     }
+    }
+   },
+   {
+    "mode": "direct-control",
+    "model": "GPT-6.2 Sol",
+    "maker": "OpenAI",
+    "setting": "high effort",
+    "variant": true,
+    "marks": {
+     "bench2drive": {
+      "mark": 61.6231,
+      "lo": 55.2816,
+      "hi": 68.0588,
+      "solved": 35.0,
+      "diff": 3.2826
+     },
+     "hugsim": {
+      "mark": 45.6591,
+      "lo": 38.0194,
+      "hi": 53.6336,
+      "solved": 31.0,
+      "diff": 7.8241
+     },
+     "overall": {
+      "mark": 53.6411,
+      "lo": 48.4752,
+      "hi": 58.6891,
+      "solved": 66.0,
+      "diff": 5.5533
+     }
+    }
+   },
+   {
+    "mode": "reward-scoring",
+    "model": "DeepSeek V4.1 Flash",
+    "maker": "DeepSeek",
+    "setting": "high effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 61.5501,
+      "lo": 55.2751,
+      "hi": 68.0194,
+      "solved": 39.0,
+      "diff": 3.2096
+     },
+     "hugsim": {
+      "mark": 45.3526,
+      "lo": 37.4031,
+      "hi": 53.2324,
+      "solved": 26.0,
+      "diff": 7.5176
+     },
+     "overall": {
+      "mark": 53.4513,
+      "lo": 48.322,
+      "hi": 58.6732,
+      "solved": 65.0,
+      "diff": 5.3636
+     }
+    }
+   },
+   {
+    "mode": "reward-scoring",
+    "model": "Claude Opus 5.5",
+    "maker": "Anthropic",
+    "setting": "medium effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 62.4978,
+      "lo": 56.2629,
+      "hi": 68.8147,
+      "solved": 36.0,
+      "diff": 4.1573
+     },
+     "hugsim": {
+      "mark": 43.152,
+      "lo": 35.3398,
+      "hi": 51.0354,
+      "solved": 25.0,
+      "diff": 5.317
+     },
+     "overall": {
+      "mark": 52.8249,
+      "lo": 47.7293,
+      "hi": 57.834,
+      "solved": 61.0,
+      "diff": 4.7371
+     }
+    }
+   },
+   {
+    "mode": "direct-control",
+    "model": "GPT-6.2 Sol",
+    "maker": "OpenAI",
+    "setting": "medium effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 60.8678,
+      "lo": 54.4461,
+      "hi": 67.2845,
+      "solved": 36.0,
+      "diff": 2.5273
+     },
+     "hugsim": {
+      "mark": 44.7035,
+      "lo": 37.0318,
+      "hi": 52.5043,
+      "solved": 27.0,
+      "diff": 6.8685
+     },
+     "overall": {
+      "mark": 52.7856,
+      "lo": 47.7444,
+      "hi": 57.8769,
+      "solved": 63.0,
+      "diff": 4.6979
+     }
+    }
+   },
+   {
+    "mode": "system-orchestration",
+    "model": "Claude Opus 5.5",
+    "maker": "Anthropic",
+    "setting": "high effort, may only change the speed",
+    "variant": true,
+    "marks": {
+     "bench2drive": {
+      "mark": 57.2159,
+      "lo": 50.8081,
+      "hi": 63.6684,
+      "solved": 32.0,
+      "diff": -1.1246
+     },
+     "hugsim": {
+      "mark": 46.9914,
+      "lo": 39.1818,
+      "hi": 54.7353,
+      "solved": 31.0,
+      "diff": 9.1564
+     },
+     "overall": {
+      "mark": 52.1037,
+      "lo": 46.9237,
+      "hi": 57.1697,
+      "solved": 63.0,
+      "diff": 4.0159
+     }
+    }
+   },
+   {
+    "mode": "system-orchestration",
+    "model": "GPT-6.2 Sol",
+    "maker": "OpenAI",
+    "setting": "high effort, may only change the speed",
+    "variant": true,
+    "marks": {
+     "bench2drive": {
+      "mark": 58.0983,
+      "lo": 52.087,
+      "hi": 64.2439,
+      "solved": 31.0,
+      "diff": -0.2422
+     },
+     "hugsim": {
+      "mark": 43.2163,
+      "lo": 35.4685,
+      "hi": 51.0728,
+      "solved": 28.0,
+      "diff": 5.3813
+     },
+     "overall": {
+      "mark": 50.6573,
+      "lo": 45.7277,
+      "hi": 55.7206,
+      "solved": 59.0,
+      "diff": 2.5696
+     }
+    }
+   },
+   {
+    "mode": "direct-control",
+    "model": "Claude Opus 5.5",
+    "maker": "Anthropic",
+    "setting": "medium effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 45.6352,
+      "lo": 39.2668,
+      "hi": 52.076,
+      "solved": 21.0,
+      "diff": -12.7053
+     },
+     "hugsim": {
+      "mark": 25.5607,
+      "lo": 19.6451,
+      "hi": 31.7731,
+      "solved": 11.0,
+      "diff": -12.2743
+     },
+     "overall": {
+      "mark": 35.5979,
+      "lo": 31.1371,
+      "hi": 40.0475,
+      "solved": 32.0,
+      "diff": -12.4898
+     }
+    }
+   },
+   {
+    "mode": "direct-control",
+    "model": "Claude Opus 5.5",
+    "maker": "Anthropic",
+    "setting": "high effort",
+    "variant": true,
+    "marks": {
+     "bench2drive": {
+      "mark": 47.1027,
+      "lo": 40.4356,
+      "hi": 53.9564,
+      "solved": 24.0,
+      "diff": -11.2378
+     },
+     "hugsim": {
+      "mark": 22.71,
+      "lo": 17.3246,
+      "hi": 28.3834,
+      "solved": 8.0,
+      "diff": -15.125
+     },
+     "overall": {
+      "mark": 34.9063,
+      "lo": 30.6502,
+      "hi": 39.3388,
+      "solved": 32.0,
+      "diff": -13.1814
+     }
+    }
+   },
+   {
+    "mode": "direct-control",
+    "model": "DeepSeek V4.1 Flash",
+    "maker": "DeepSeek",
+    "setting": "high effort",
+    "marks": {
+     "bench2drive": {
+      "mark": 43.3614,
+      "lo": 36.7634,
+      "hi": 50.0536,
+      "solved": 20.0,
+      "diff": -14.9791
+     },
+     "hugsim": {
+      "mark": 21.6191,
+      "lo": 16.3928,
+      "hi": 27.3473,
+      "solved": 7.0,
+      "diff": -16.2159
+     },
+     "overall": {
+      "mark": 32.4902,
+      "lo": 28.234,
+      "hi": 36.819,
+      "solved": 27.0,
+      "diff": -15.5975
+     }
+    }
+   }
+  ],
+  "coming": [
+   {
+    "mode": "direct-control",
+    "model": "Gemini 4 Carbon",
+    "maker": "Google"
+   },
+   {
+    "mode": "reward-scoring",
+    "model": "Gemini 4 Carbon",
+    "maker": "Google"
+   }
+  ]
+ },
+ "roadmap": [
+  {
+   "title": "Done",
+   "items": [
+    {
+     "status": "done",
+     "text": "GPT-6.2 Sol in all three modes"
+    },
+    {
+     "status": "done",
+     "text": "Claude Opus 5.5 in all three modes"
+    },
+    {
+     "status": "done",
+     "text": "DeepSeek V4.1 Flash in Direct Control and Reward Scoring"
+    },
+    {
+     "status": "done",
+     "text": "Test list and the scores of every run on GitHub"
+    }
+   ]
+  },
+  {
+   "title": "In progress",
+   "items": [
+    {
+     "status": "running",
+     "text": "Gemini 4 Carbon in Direct Control and Reward Scoring"
+    },
+    {
+     "status": "running",
+     "text": "Paper"
+    }
+   ]
+  },
+  {
+   "title": "Next",
+   "items": [
+    {
+     "status": "planned",
+     "text": "More models in all three modes"
+    },
+    {
+     "status": "planned",
+     "text": "Prompts and code on GitHub"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12",
+   "text": "First round: eight systems from three models, 200 tests each, next to the specialist DrivoR."
+  }
+ ]
+}

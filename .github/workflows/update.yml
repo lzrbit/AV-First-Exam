@@ -1,0 +1,37 @@
+# Computes the leaderboard from results/ and data/ after every push and saves README.md and website.json.
+# The website (https://lzrbit.github.io/AV-First-Exam/) reads website.json from the main branch.
+name: Leaderboard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: leaderboard-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: python scripts/build.py
+      - name: Save the new tables
+        if: github.event_name != 'pull_request'
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Update leaderboard"
+            git push
+          fi

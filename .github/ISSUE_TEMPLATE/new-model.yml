@@ -1,0 +1,30 @@
+name: Suggest a model
+description: Which model or agent should take the exam next?
+title: "Model: "
+labels: ["model"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model or agent
+      placeholder: Name and version
+    validations:
+      required: true
+  - type: checkboxes
+    id: modes
+    attributes:
+      label: Modes
+      options:
+        - label: Direct Control
+        - label: Reward Scoring
+        - label: System Orchestration
+  - type: input
+    id: access
+    attributes:
+      label: How can we run it?
+      placeholder: API, command line tool or open weights
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: For example your own results, or a setting that matters for this model.

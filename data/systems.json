@@ -1,0 +1,37 @@
+{
+  "round": "First round, December 2026",
+  "updated": "2026-12-21",
+  "baseline": {
+    "name": "DrivoR alone",
+    "mode": "specialist",
+    "note": "mean of its runs",
+    "runs": {
+      "bench2drive": ["drivor_run1", "drivor_run2", "drivor_run3", "drivor_run4", "drivor_run5"],
+      "hugsim": ["drivor_run1", "drivor_run2", "drivor_run4"]
+    },
+    "why": "Runs 1, 3 and 5 are nearly identical in HUGSIM, so only one of them counts there."
+  },
+  "controls": [
+    {"scores": "control_simple-rule", "mode": "specialist", "name": "DrivoR + simple rule", "note": "control, no agent"},
+    {"scores": "control_simple-rule_true-distances", "mode": "specialist", "name": "DrivoR + simple rule", "note": "control, told the true distances", "variant": true}
+  ],
+  "systems": [
+    {"scores": "direct-control_gpt-6.2-sol", "mode": "direct-control", "model": "GPT-6.2 Sol", "maker": "OpenAI", "setting": "medium effort"},
+    {"scores": "direct-control_claude-opus-5.5", "mode": "direct-control", "model": "Claude Opus 5.5", "maker": "Anthropic", "setting": "medium effort"},
+    {"scores": "direct-control_deepseek-v4.1-flash", "mode": "direct-control", "model": "DeepSeek V4.1 Flash", "maker": "DeepSeek", "setting": "high effort"},
+    {"scores": "reward-scoring_gpt-6.2-sol", "mode": "reward-scoring", "model": "GPT-6.2 Sol", "maker": "OpenAI", "setting": "medium effort"},
+    {"scores": "reward-scoring_claude-opus-5.5", "mode": "reward-scoring", "model": "Claude Opus 5.5", "maker": "Anthropic", "setting": "medium effort"},
+    {"scores": "reward-scoring_deepseek-v4.1-flash", "mode": "reward-scoring", "model": "DeepSeek V4.1 Flash", "maker": "DeepSeek", "setting": "high effort"},
+    {"scores": "system-orchestration_gpt-6.2-sol", "mode": "system-orchestration", "model": "GPT-6.2 Sol", "maker": "OpenAI", "setting": "medium effort"},
+    {"scores": "system-orchestration_claude-opus-5.5", "mode": "system-orchestration", "model": "Claude Opus 5.5", "maker": "Anthropic", "setting": "medium effort"},
+    {"scores": "direct-control_gpt-6.2-sol_high", "mode": "direct-control", "model": "GPT-6.2 Sol", "maker": "OpenAI", "setting": "high effort", "variant": true},
+    {"scores": "direct-control_claude-opus-5.5_high", "mode": "direct-control", "model": "Claude Opus 5.5", "maker": "Anthropic", "setting": "high effort", "variant": true},
+    {"scores": "reward-scoring_gpt-6.2-sol_low", "mode": "reward-scoring", "model": "GPT-6.2 Sol", "maker": "OpenAI", "setting": "low effort, Bench2Drive only", "variant": true},
+    {"scores": "system-orchestration_gpt-6.2-sol_speed-only", "mode": "system-orchestration", "model": "GPT-6.2 Sol", "maker": "OpenAI", "setting": "high effort, may only change the speed", "variant": true},
+    {"scores": "system-orchestration_claude-opus-5.5_speed-only", "mode": "system-orchestration", "model": "Claude Opus 5.5", "maker": "Anthropic", "setting": "high effort, may only change the speed", "variant": true}
+  ],
+  "coming": [
+    {"mode": "direct-control", "model": "Gemini 4 Carbon", "maker": "Google"},
+    {"mode": "reward-scoring", "model": "Gemini 4 Carbon", "maker": "Google"}
+  ]
+}
