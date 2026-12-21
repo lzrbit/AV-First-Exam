@@ -1,6 +1,8 @@
 <p align="center"><a href="https://lzrbit.github.io/AV-First-Exam/"><img src="assets/mountain-marks.webp" alt="Marks of nine systems on a mountain road to 100 points" width="100%"></a></p>
 
-# AV First Exam
+<img src="assets/icon.svg" alt="A²V logo" width="84" align="right">
+
+# Agentic AV First Exam (A²V)
 
 **Evaluating General-Purpose AI Agents in Autonomous Driving**
 
@@ -92,8 +94,8 @@ python3 scripts/build.py      # compute the tables on your own computer
 ## Cite
 
 ```bibtex
-@misc{avfirstexam2026,
-  title = {{AV First Exam}: Evaluating General-Purpose {AI} Agents in Autonomous Driving},
+@misc{agenticavfirstexam2026,
+  title = {{Agentic AV First Exam}: Evaluating General-Purpose {AI} Agents in Autonomous Driving},
   year  = {2026},
   note  = {Project page},
   url   = {https://lzrbit.github.io/AV-First-Exam/}

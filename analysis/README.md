@@ -1,6 +1,6 @@
 # Analysis
 
-These scripts compute the numbers, tables and figure data of the AV First Exam paper from the results of every run. They write the CSV files in [`out/`](out); the files there were made this way and give the numbers in the paper.
+These scripts compute the numbers, tables and figure data of the Agentic AV First Exam paper from the results of every run. They write the CSV files in [`out/`](out); the files there were made this way and give the numbers in the paper.
 
 ## Run
 

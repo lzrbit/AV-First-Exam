@@ -2,12 +2,12 @@
  "format": 2,
  "written_by": "scripts/build.py, edit data/ and results/ instead",
  "project": {
-  "title": "AV First Exam: Evaluating General-Purpose AI Agents in Autonomous Driving",
+  "title": "Agentic AV First Exam: Evaluating General-Purpose AI Agents in Autonomous Driving",
   "repository": "https://github.com/lzrbit/AV-First-Exam",
   "website": "https://lzrbit.github.io/AV-First-Exam/",
   "paper": null,
   "authors": [],
-  "bibtex": "@misc{avfirstexam2026,\n  title = {{AV First Exam}: Evaluating General-Purpose {AI} Agents in Autonomous Driving},\n  year  = {2026},\n  note  = {Project page},\n  url   = {https://lzrbit.github.io/AV-First-Exam/}\n}"
+  "bibtex": "@misc{agenticavfirstexam2026,\n  title = {{Agentic AV First Exam}: Evaluating General-Purpose {AI} Agents in Autonomous Driving},\n  year  = {2026},\n  note  = {Project page},\n  url   = {https://lzrbit.github.io/AV-First-Exam/}\n}"
  },
  "leaderboard": {
   "round": "First round, December 2026",
